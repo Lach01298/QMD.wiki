@@ -5,7 +5,7 @@ Linear Accelerators accelerate particles from a Ion source to high energy.
 Linear Accelerators are a cuboid of Accelerator Casings or glass that must be 5 wide. They must have a Coolant inlet, outlet and energy port. There must be a continuous line of Accelerator Beams down the center. where the beams meet the casing there must be an accelerator Ion source at one end and a Accelerator beam port at the other.
 
 Pictured is a empty Linear Accelerator.
-
+![](https://imgur.com/JlSDloC)
 
 Inside the Accelerator there can be 2 types of structure A Radio Frequency (RF) Cavity or a Quadrupole Magnet.
 ## RF Cavity
