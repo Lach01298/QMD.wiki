@@ -13,3 +13,7 @@ Planned:
 * Collision Chambers 
 * Deceleration Rings
 * Particle Storage
+* Decay Chambers
+* Muon catalyzed fusion
+* antimatter production
+* Half life inspired weapons and tools
