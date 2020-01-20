@@ -29,3 +29,14 @@ To choose the particle you want to accelerate you must place a item e.g a canist
 
 To Start the accelerator just give the controller a redstone signal. Note: this will start the power usage which can be quite high and increase the heating to the max heating. 
 
+## Particle Energy
+The resulting Particle Energy is calculated using `E=QV` where `Q` is the particles charge and `V` is the accelerators voltage.
+
+## Luminosity 
+The resulting Luminosity is calculated using `L=AS` where `A` is the amount of particles and `S` is the Quadrupole strength of the accelerator.
+
+## Power Usage
+`P=p(2-e)` where `p` is sum of all the components Base Power and 'e' is the product of all the component efficiencies.
+
+## Max Heating
+`H=H_c+H_e` where `H_c` is sum of all the components Heat Produced and 'H_e' is the maximum external heating which is `H_e=T_e*0.001*s` where 'T_e' is the environment temperature usually around 300 K and `s` is the surface area of the accelerator.
