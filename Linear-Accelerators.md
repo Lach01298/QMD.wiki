@@ -9,14 +9,14 @@ Pictured is a empty Linear Accelerator.
 
 Inside the Accelerator there can be 2 types of structure A Radio Frequency (RF) Cavity or a Quadrupole Magnet.
 ## RF Cavity
-A RF cavity is constructed from RF Cavity blocks in a ring of 8 around the accelerator beam as shown.
+A RF cavity is constructed from RF Cavity blocks of the same type in a ring of 8 around the accelerator beam as shown.
 ![2020-01-20_10 17 49](https://user-images.githubusercontent.com/8176057/72690434-84496580-3b70-11ea-91c8-0159e16825ad.png)
-Rf Cavities cannot be directly next to each other requiring at least a block space between them. RF cavities increase the accelerating voltage of the accelerator and thus the energy of the resulting particle out the end.
+Rf Cavities cannot be directly next to each other requiring at least a block space between them. RF cavities increase the accelerating voltage of the accelerator and thus the energy of the resulting particle out the end. The accelerating voltage of each Rf Cavity is determined by the type of cavity block the are made of.
 
 ## Quadrupole Magnet
-Quadrupole Magnets are constructed from 4 Accelerator Electromagnets around a Accelerator Beam as shown.
+Quadrupole Magnets are constructed from 4 Accelerator Electromagnets of the same type around a Accelerator Beam as shown.
 ![2020-01-20_10 18 17](https://user-images.githubusercontent.com/8176057/72690449-a511bb00-3b70-11ea-9ba2-6f521e065df6.png)
-Quadrupoles increase the luminosity (Basically focus/confinement) of the particle beam. Currently Luminosity is used to tell how far a beam can travel in a beam line and that a target chamber to perform a recipe must have a beam of at least 100 lu (Luminosity Units). In the future luminosity will be more important for colliders.
+Quadrupoles increase the luminosity (Basically focus/confinement) of the particle beam. Currently Luminosity is used to tell how far a beam can travel in a beam line and that a target chamber to perform a recipe must have a beam of at least 100 lu (Luminosity Units). In the future luminosity will be more important for colliders. The strength of a quadrupole is determined by the type of electromagnet used to create it.
 
 ## Coolers
 each component rf cavity blocks and electromagnet produce heat while operating to get rid of this heat coolers are placed inside the accelerator. They only work if there required rules as shown on the tool tip are meet.
@@ -30,10 +30,10 @@ To choose the particle you want to accelerate you must place a item e.g a canist
 To Start the accelerator just give the controller a redstone signal. Note: this will start the power usage which can be quite high and increase the heating to the max heating. 
 
 ## Particle Energy
-The resulting Particle Energy is calculated using `E=QV` where `Q` is the particles charge and `V` is the accelerators voltage.
+The resulting Particle Energy is calculated using `E=QV` where `Q` is the particles charge and `V` is the accelerators voltage which is the sum of all the RF Cavities (the structure not the block) voltages.
 
 ## Luminosity 
-The resulting Luminosity is calculated using `L=AS` where `A` is the amount of particles and `S` is the Quadrupole strength of the accelerator.
+The resulting Luminosity is calculated using `L=AS` where `A` is the amount of particles and `S` is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
 
 ## Power Usage
 `P=p(2-e)` where `p` is sum of all the components Base Power and `e` is the product of all the component efficiencies.
