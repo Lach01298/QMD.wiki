@@ -7,9 +7,9 @@ Currently include:
 * [Synchrotron Accelerators](https://github.com/Lach01298/QMD/wiki/Synchrotron-Accelerators)
 * [Target Chamber](https://github.com/Lach01298/QMD/wiki/Tagret-Chamber)
 * Materials
-* Particles
+* [Particles](https://github.com/Lach01298/QMD/wiki/Particles)
 
 Planned:
-* Collinder Chambers
+* Collision Chambers 
 * Deceleration Rings
 * Particle Storage
