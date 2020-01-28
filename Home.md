@@ -16,4 +16,5 @@ Planned:
 * Decay Chambers
 * Muon catalyzed fusion
 * Antimatter production
+* Accelerator driven Subcritical reactors
 * Half life inspired weapons and tools
