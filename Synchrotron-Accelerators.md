@@ -35,7 +35,7 @@ The resulting Particle Energy is more complicated to figure out than a linear ac
 The max energy (in MeV) from the dipole strength `E_f=(QdR)^2/(2m)` where `Q` is the particle charge, `d` is the dipole strength which is the sum of the strengths of the dipoles, `R` is the radius of the synchrotron (half the side length) and 'm' is the mass of the particle in MeV/c^2.
 For heavy particles like the proton this is the major concern.
 
-The max energy (in MeV) from the Radiation losses `E_r=3Vm^4R/|Q|` where `V` is the accelerators voltage (in MV).
+The max energy (in MeV) from the Radiation losses `E_r=3Vm^4R/|Q|` where `V` is the accelerator's voltage (in MV).
 For light particles like the electron this is the major concern.
 
 ## Luminosity 
