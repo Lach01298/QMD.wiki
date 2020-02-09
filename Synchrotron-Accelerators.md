@@ -32,10 +32,10 @@ Same as [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accele
 ## Particle Energy
 The resulting Particle Energy is more complicated to figure out than a linear accelerator the energy is limited by 2 factors it is the smaller of the 2. These factors are from the dipole field strength and the synchrotron radiation losses. 
  
-The max energy (in MeV) from the dipole strength `E_f=(QdR)^2/(2m)` where `Q` is the particle charge, `d` is the dipole strength which is the sum of the strengths of the dipoles, `R` is the radius of the synchrotron (half the side length) and 'm' is the mass of the particle in MeV/c^2.
+The max energy (in GeV) from the dipole strength `E_f=(QdR)^2/(2m)` where `Q` is the particle charge, `d` is the dipole strength which is the sum of the strengths of the dipoles, `R` is the radius of the synchrotron and 'm' is the mass of the particle in MeV/c^2.
 For heavy particles like the proton this is the major concern.
 
-The max energy (in MeV) from the Radiation losses `E_r=3Vm^4R/|Q|` where `V` is the accelerator's voltage (in MV).
+The max energy (in GeV) from the Radiation losses `E_r=m(300*VR/|Q|)^0.25` where `V` is the accelerator's voltage (in MV).
 For light particles like the electron this is the major concern.
 
 ## Luminosity 
