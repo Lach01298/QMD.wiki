@@ -8,7 +8,7 @@ Currently include:
 * [Target Chamber](https://github.com/Lach01298/QMD/wiki/Tagret-Chamber)
 * Materials
 * [Particles](https://github.com/Lach01298/QMD/wiki/Particles)
-* Decay Chambers
+* [Decay Chambers](https://github.com/Lach01298/QMD/wiki/Decay-Chamber)
 
 Planned:
 * Collision Chambers 
