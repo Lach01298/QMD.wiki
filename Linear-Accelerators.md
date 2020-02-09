@@ -40,3 +40,6 @@ The resulting Luminosity is calculated using `L=AS` where `A` is the amount of p
 
 ## Max Heating
 `H=H_c+H_e` where `H_c` is sum of all the components Heat Produced and `H_e` is the maximum external heating which is `H_e=T_e*0.001*s` where `T_e` is the environment temperature usually around 300 K and `s` is the surface area of the accelerator.
+
+# Ion Source
+The Ion source must be placed at one end of the beam pointing inwords. Its job is to create the particles from items and put them into the accelerator. Items can be piped into the ion source and it also has a gui for manual access. Ion source recipes can be looked up in JEI. Here is an example:
