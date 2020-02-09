@@ -1,8 +1,8 @@
 # Intro 
-Linear Accelerators accelerate particles from a Ion source to high energy.
+Linear Accelerators can operate in one of two modes. The first accelerates particles from a Ion source to high energy. The second accelerates particles put into it to higher energies.
 
 # Construction
-Linear Accelerators are a cuboid of Accelerator Casings or glass that must be 5 wide. They must have a Coolant inlet, outlet and energy port. There must be a continuous line of Accelerator Beams down the center. where the beams meet the casing there must be an accelerator Ion source at one end and a Accelerator beam port at the other.
+Linear Accelerators are a cuboid of Accelerator Casings or glass that must be 5 wide. They must have a Coolant inlet, outlet and energy port. There must be a continuous line of Accelerator Beams down the center. Where the beams meet the casing there must be an accelerator Ion source (or input beam port if in 2nd mode) at one end and an output Accelerator Beam Port at the other.
 
 Pictured is a empty Linear Accelerator.
 ![2020-01-20_09 43 26](https://user-images.githubusercontent.com/8176057/72690412-549a5d80-3b70-11ea-8d10-38bff375340f.png)
