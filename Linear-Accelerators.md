@@ -16,7 +16,9 @@ Rf Cavities cannot be directly next to each other requiring at least a block spa
 ## Quadrupole Magnet
 Quadrupole Magnets are constructed from 4 Accelerator Electromagnets of the same type around a Accelerator Beam as shown.
 ![2020-01-20_10 18 17](https://user-images.githubusercontent.com/8176057/72690449-a511bb00-3b70-11ea-9ba2-6f521e065df6.png)
-Quadrupoles increase the luminosity (Basically focus/confinement) of the particle beam. Currently Luminosity is used to tell how far a beam can travel in a beam line and that a target chamber to perform a recipe must have a beam of at least 100 lu (Luminosity Units). In the future luminosity will be more important for colliders. The strength of a quadrupole is determined by the type of electromagnet used to create it.
+Quadrupoles increase the luminosity (Basically focus/confinement) of the particle beam. Currently Luminosity is used to tell how far a beam can travel. If the beam travels to far in a accelerator it will not output. So more quadrapoles need to be added to compensate the loss in luminosity.
+
+ and that a target chamber to perform a recipe must have a beam of at least 100 lu (Luminosity Units).In the future luminosity will be more important for colliders. The strength of a quadrupole is determined by the type of electromagnet used to create it.
 
 ## Coolers
 each component rf cavity blocks and electromagnet produce heat while operating to get rid of this heat coolers are placed inside the accelerator. They only work if there required rules as shown on the tool tip are meet.
