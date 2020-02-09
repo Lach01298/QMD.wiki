@@ -12,7 +12,7 @@ Target chamber with detectors in it:
 ![2020-01-20_12 08 53](https://user-images.githubusercontent.com/8176057/72692011-aac1cd80-3b7d-11ea-8549-a116858f08d4.png)
 
 ## Outputs
-There can be 0 to 3 output beams depending on how the Target Chamber is constructed. The Position the output is in relative to the input determines which beam comes out. The beams come out 1 to 3 clockwise from the input and correspond to top to bottom in the Gui of the Target Chamber.
+There can be 0 to 3 output beams depending on how the Target Chamber is constructed. The Position the output is in relative to the input determines which beam comes out. The beams come out 1 to 3 clockwise from the input and correspond to top to bottom in the Gui of the Target Chamber. But this can be switched by shift right clicking one of the 2 "side" beam ports
 
 Chamber with 2 outputs:
 ![2020-01-20_12 16 43](https://user-images.githubusercontent.com/8176057/72692225-c1b4ef80-3b7e-11ea-9495-9e2be01d2b90.png)
