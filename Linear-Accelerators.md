@@ -43,3 +43,5 @@ The resulting Luminosity is calculated using `L=AS` where `A` is the amount of p
 
 # Ion Source
 The Ion source must be placed at one end of the beam pointing inwords. Its job is to create the particles from items and put them into the accelerator. Items can be piped into the ion source and it also has a gui for manual access. Ion source recipes can be looked up in JEI. Here is an example:
+![2020-02-10_16 50 22](https://user-images.githubusercontent.com/8176057/74124351-1d2a4880-4c26-11ea-909c-bcc531894469.png)
+A canister of hydrogen creates 100 pu/t of protons.
