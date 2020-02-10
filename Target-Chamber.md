@@ -23,3 +23,5 @@ Particle beams at the right energy must be feed into the Target chamber to work.
 A 49 MeV proton beam is being smashed into a Aluminium Ingot this produces a beam of Alpha Particles, neutrons and protons each at 8829 keV. It is slowly converting the aluminium into sodium-22.
 
 # JEI
+![2020-02-10_17 38 58](https://user-images.githubusercontent.com/8176057/74127086-ad1fc080-4c2d-11ea-972d-8d9c0d9ef84b.png)
+In this example carbon is bombarded with a proton between energies of 45-50 MeV this turns it into Beryllium-7 and releases an alpha particle, neutron and proton. This reaction is endothermic so the energy gain is negative. To calculate the output particle energies it is the inputed particle energy divide equally between the particles plus the energy released. e.g if a proton is inputed at 47 MeV the neutron will be released at 47/3 + -8.755 = 6.911 MeV 
