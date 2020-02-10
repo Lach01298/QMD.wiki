@@ -46,3 +46,10 @@ Same as [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accele
 
 ## Max Heating
 Same as [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators).
+
+# Control
+
+## Redstone
+Accelerator Beam Ports can be controlled using redstone. By default if a disabled port is given a redstone pulse it will turn into a input port and turn the previous input port off into a disabled port. This can be changed by shift right clicking with an empty hand on port. Changing the switch type to output mode. This means if the disabled port is giving a redstone pulse it will turn into an output port and disable the previous output.
+
+Just like on the [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators) the strength of the redstone signal on the controller determines the output particle energy. 
