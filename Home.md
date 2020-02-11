@@ -5,10 +5,10 @@ Quantum minecraft dynamics is a mod that brings particle Physics to minecraft.
 Currently include:
 * [Linear Accelerators](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators)
 * [Synchrotron Accelerators](https://github.com/Lach01298/QMD/wiki/Synchrotron-Accelerators)
-* [Target Chamber](https://github.com/Lach01298/QMD/wiki/Tagret-Chamber)
+* [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber)
 * Materials
 * [Particles](https://github.com/Lach01298/QMD/wiki/Particles)
-* [Decay Chambers](https://github.com/Lach01298/QMD/wiki/Decay-Chamber)
+* [Decay Chambers](https://github.com/Lach01298/QMD/wiki/Decay-Chamber))
 
 Planned:
 * Collision Chambers 
