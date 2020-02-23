@@ -24,10 +24,10 @@ Note:the energy loss only occurs when the beam is bent if it goes straight throu
 The Beam Luminosity is lost like in Accelerators so make sure that the luminosity is high enough to get through the beam diverter.
 
 ## Power Usage
-Same as an Accelerator
+Same as [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators).
 
 ## Max Heating
-Same as an Accelerator
+Same as [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators).
 
 
 # Control
