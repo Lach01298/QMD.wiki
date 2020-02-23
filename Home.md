@@ -1,4 +1,4 @@
-Quantum minecraft dynamics is a mod that brings particle Physics to minecraft.
+**Quantum Minecraft Dynamics** (QMD) is a mod that brings some real (and some fictional) Particle Physics to minecraft. This mod is a addon to the fantastic mod Nuclearcraft by Tomdodd4598.
 
 ![2020-01-19_20 56 23](https://user-images.githubusercontent.com/8176057/72691725-ad232800-3b7b-11ea-910d-d42d1defe023.png)
 
@@ -26,10 +26,13 @@ Quantum minecraft dynamics is a mod that brings particle Physics to minecraft.
 * Tungsten Carbide Neutron Reflector
 
 # Planned Features
+* Cryogenic system
+* Fluid mining
 * Collision Chambers 
 * Deceleration Rings
-* Particle Storage
+* Particle storage
 * Muon catalyzed fusion
-* Antimatter production
-* Accelerator driven Subcritical reactors
+* Antimatter production and storage
+* Accelerator driven subcritical reactors
 * Half life inspired weapons and tools
+* Some science fiction particle physics
