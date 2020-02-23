@@ -5,7 +5,7 @@ Here are some examples of recipes:
 
 In each case nitric, hydrochloric and sulfuric acid is use to extract 2.5 (on average) of the ores dust with the possibility of various trace dusts such as nickel, cobalt, thorium and niobium.
 
-#Craft Tweaker Integration
+# Craft Tweaker Integration
 Uses the same system as nuclearcraft. Variables in [] are optional
 commands are:
 * mods.qmd.ore_leacher.addRecipe( input item, input fluid 1, input fluid 2, input fluid 3, output item 1, output item 2, output item 3, [time multiplier], [power Multiplier], [radiation])
