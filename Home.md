@@ -13,15 +13,15 @@ Quantum minecraft dynamics is a mod that brings particle Physics to minecraft.
 * [Decay Chambers](https://github.com/Lach01298/QMD/wiki/Decay-Chamber)
 
 ## Materials
-* various elements
-* various fluids
-* various isotopes
-* various items
+* Elements and Alloys
+* Fluids
+* Isotopes
+* Items
 
-# Particles
+## Particles
 * [Particles](https://github.com/Lach01298/QMD/wiki/Particles)
 
-# Machines and parts
+## Machines and parts
 * [Ore Leacher](https://github.com/Lach01298/QMD/wiki/Ore-Leacher)
 * Tungsten Carbide Neutron Reflector
 
