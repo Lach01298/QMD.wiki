@@ -23,6 +23,7 @@
 
 ## Machines and parts
 * [Ore Leacher](https://github.com/Lach01298/QMD/wiki/Ore-Leacher)
+* [Irradiator](https://github.com/Lach01298/QMD/wiki/Irradiator)
 * Tungsten Carbide Neutron Reflector
 
 # Planned Features
