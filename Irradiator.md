@@ -5,7 +5,7 @@ Here is a example recipe:
 ![2020-03-07_09 09 42](https://user-images.githubusercontent.com/8176057/76126579-91081700-6053-11ea-99d4-395cad172e2f.png)
  This is turning Rotten Flesh into "Not so Rotten Flesh" a food source that gives you radiation resistance.
 
-#Craft Tweaker Integration
+# Craft Tweaker Integration
 Uses the same system as nuclearcraft. Variables in [] are optional commands are:
 
 mods.qmd.irradiator.addRecipe( input item, output item , [time multiplier], [power Multiplier], [radiation])
