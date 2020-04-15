@@ -19,7 +19,7 @@ Chamber with 2 outputs:
 # Operation
 Particle beams at the right energy must be feed into the Target chamber to work. Here is an example:
 ![2020-04-15_16 53 25](https://user-images.githubusercontent.com/8176057/79307653-969e2a00-7f3a-11ea-94ee-768d6f3fbd86.png)
-A 100 pu/t 2.014 GeV proton beam is being smashed into a Lead Ingot this produces a beam of positive Pions and negative Pions each at 20 pu/t 237.14 MeV. It is slowly converting the Lead Ingot into a Platinum Ingot. To calculate how much the amount of out but particles we need to look at the recipe in JEI.
+A 100 pu/t 2.014 GeV proton beam is being smashed into a Lead Ingot this produces a beam of positive Pions and negative Pions each at 20 pu/t 237.14 MeV. It is slowly converting the Lead Ingot into a Platinum Ingot. The focus of the output beams is the same as the input beam. To calculate how much the pu/t and energy of the output beams we need to look at the recipe in JEI.
 
 # JEI
 ![2020-04-15_16 53 11](https://user-images.githubusercontent.com/8176057/79308294-acf8b580-7f3b-11ea-90b5-7c66e578a693.png)
