@@ -1,4 +1,3 @@
-# Intro
 In Quantum Minecraft Dynamics (QMD) there are many particles each with different properties.
 Currently in QMD are:
 * All the fundamental particles of the standard model of particle physics
