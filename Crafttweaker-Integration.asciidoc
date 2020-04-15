@@ -15,23 +15,30 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 
 ## Ore leacher
 
-* mods.qmd.ore_leacher.addRecipe(IIngredient inputInput,IIngredient fluidInput1,IIngredient fluidInput2,IIngredient fluidInput3, IIngredient itemOutput1,IIngredient itemOutput2,IIngredient itemOutput3, {double timeMultiplier, double powerMultiplier, double processRadiation})
+* mods.qmd.ore_leacher.addRecipe(IIngredient inputItem,IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputfluid3, IIngredient outputItem1, IIngredient outputItem2, IIngredient OutputItem3, {double timeMultiplier, double powerMultiplier, double processRadiation})
 * mods.qmd.ore_leacher.removeAllRecipes()
-* mods.qmd.ore_leacher.removeWithOutput(output item 1, output item 2, output item 3)
-* mods.qmd.ore_leacher.removeWithInput(input item, input fluid 1, input fluid 2, input fluid 3)
+* mods.qmd.ore_leacher.removeWithOutput(IIngredient outputItem1, IIngredient  outputItem2, IIngredient  outputItem3)
+* mods.qmd.ore_leacher.removeWithInput(IIngredient inputItem, IIngredient inputFluid1, inputFluid2, IIngredient inputFluid3)
 
 ### Examples 
 mods.qmd.ore_leacher.addRecipe(<ore:oreUranium>, <liquid:nitric_acid>*16, <liquid:water>*20, <liquid:sulfuric_acid>*16, <ore:dustUranium>*3,<ore:dustCopper>*2,<ore:dustChromium>, 1.0, 5.0, 0.001)
 
 
 ## Irradiator
-* mods.qmd.irradiator.addRecipe(IIngredient itemInput, IIngredient itemOutput , {double timeMultiplier, double powerMultiplier, double processRadiation}) 
+* mods.qmd.irradiator.addRecipe(IIngredient inputItem, IIngredient outputItem , {double timeMultiplier, double powerMultiplier, double processRadiation}) 
 
 **Note**: powerMultiplier doesn't do anything.
 
 * mods.qmd.irradiator.removeAllRecipes() 
-* mods.qmd.irradiator.removeWithOutput(IIngredient itemOutput)
-* mods.qmd.irradiator.removeWithInput(IIngredient itemInput)
+* mods.qmd.irradiator.removeWithOutput(IIngredient outputItem)
+* mods.qmd.irradiator.removeWithInput(IIngredient inputItem)
 
+## Target Chamber
+* mods.qmd.target_chamber.addRecipe(IIngredient inputItem, IIngredient inputParticle, IIngredient outputItem, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, long maxEnergy, double crossSection, {long energyReleased, double processRadiation})
+* mods.qmd.target_chamber.removeRecipeWithInput(IIngredient inputItem, IIngredient inputParticle)
+* mods.qmd.target_chamber.removeAllRecipes()
 
+### Examples 
+mods.qmd.target_chamber.addRecipe(<ore:ingotGold>, ((<particle:tau>*10000000)^50000)~2.0, <minecraft:diamond>, <particle:positron>*2, <particle:higgs_boson>, <particle:electron>*2, 53000, 0.53, -20000, 0.001)
 
+**Note**: the input particles amount is the amount of particles needed to convert the item, Its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negitive particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
