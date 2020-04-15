@@ -1,4 +1,3 @@
-# Intro 
 Synchrotron Accelerators accelerate particles put into them to much higher energies.
 
 # Construction
