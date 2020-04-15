@@ -1,5 +1,7 @@
 **Quantum Minecraft Dynamics** (QMD) is a mod that brings some real (and some fictional) Particle Physics to minecraft. This mod is a addon to the fantastic mod Nuclearcraft by Tomdodd4598.
 
+This wiki is currently up to date for version 0.6 of QMD.
+
 ![2020-01-19_20 56 23](https://user-images.githubusercontent.com/8176057/72691725-ad232800-3b7b-11ea-910d-d42d1defe023.png)
 
 # Currently Features
