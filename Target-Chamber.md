@@ -1,11 +1,11 @@
 Target Chambers are where you smash particle beams into a fixed target of material to induce nuclear reactions.
 
 # Construction
-Target Chambers are a Cubes of Particle Chamber Casings or glass. They must have 2 Particle Chamber Ports, 1 input Particle Chamber Beam Port and Particle Chamber Energy Port. In the center there must be a Particle Chamber Target connected to any beam ports via a line of Particle Chamber Beams. Empty Target chamber without outputs shown:
+Target Chambers are a Cubes of Particle Chamber Casings or glass. They must have 1 input Particle Chamber Beam Port and Particle Chamber Energy Port with the option of Particle Chamber ports for piping items in and out . In the center there must be a Particle Chamber connected to any beam ports via a line of Particle Chamber Beams. Empty Target chamber without outputs shown:
 ![2020-01-20_12 05 12](https://user-images.githubusercontent.com/8176057/72691942-28d1a480-3b7d-11ea-8188-1a3ed4f977d9.png)
 
 ## Detectors
-Detectors can be place in Target Chambers to speed up the process of converting items. For them to work they need to be place within a certain distance from the Target Chamber.
+Detectors can be place in Target Chambers this increases the efficiency of the chamber which speeds up the process of converting items and can make reactions more efficient. For them to work they need to be place within a certain distance from the Target Chamber.
 
 Target chamber with detectors in it:
 ![2020-01-20_12 08 53](https://user-images.githubusercontent.com/8176057/72692011-aac1cd80-3b7d-11ea-8549-a116858f08d4.png)
@@ -18,9 +18,14 @@ Chamber with 2 outputs:
 
 # Operation
 Particle beams at the right energy must be feed into the Target chamber to work. Here is an example:
-![2020-01-20_12 21 22](https://user-images.githubusercontent.com/8176057/72692347-75b67a80-3b7f-11ea-8be2-33679a9ef470.png)
-A 49 MeV proton beam is being smashed into a Aluminium Ingot this produces a beam of Alpha Particles, neutrons and protons each at 8829 keV. It is slowly converting the aluminium into sodium-22.
+![2020-04-15_16 53 25](https://user-images.githubusercontent.com/8176057/79307653-969e2a00-7f3a-11ea-94ee-768d6f3fbd86.png)
+A 100 pu/t 2.014 GeV proton beam is being smashed into a Lead Ingot this produces a beam of positive Pions and negative Pions each at 20 pu/t 237.14 MeV. It is slowly converting the Lead Ingot into a Platinum Ingot. To calculate how much the amount of out but particles we need to look at the recipe in JEI.
 
 # JEI
-![2020-04-15_16 27 33](https://user-images.githubusercontent.com/8176057/79305147-2a212c00-7f36-11ea-926d-578390f63981.png)
-In this example carbon is bombarded with a proton between energies of 45-50 MeV this turns it into Beryllium-7 and releases an alpha particle, neutron and proton. This reaction is endothermic so the energy gain is negative. To calculate the output particle energies it is the inputed particle energy divide equally between the particles plus the energy released. e.g if a proton is inputed at 47 MeV the neutron will be released at 47/3 + -8.755 = 6.911 MeV 
+![2020-04-15_16 53 11](https://user-images.githubusercontent.com/8176057/79308294-acf8b580-7f3b-11ea-90b5-7c66e578a693.png)
+Here we see important information about the recipe.
+
+ This is the same example as given in the Operation. we can see that 1 pu of Pion + is made and that the cross-section is 4% so to calculate the amount of pion + outputed we use `a_out = a_in*a*(crossSection*efficiency <=1)` where `a_in` is the amount of particles inputted, `a` is the amount said in the recipe, `crossSection` is the recipe Cross-Section and `efficiency` is the chambers efficiency. So in this case `100*1*0.04*5.10 = 20.4 -> 20` so 20 pu is outputted as in the picture in the Operation section. Note that the value of `crossSection*efficiency` is capped at 100% e.g if the chamber efficiency was 5000%: it would output `100*1*1 = 100` not `100*1*0.04*50 = 200`.
+
+To figure out the energy of the particles out we use `E=(E_0+Q)/n`where `E_0` is the input particle energy `Q` is the energy released and `n` is the total amount of particles outputted in the recipe. In the example case 1 pion + and 1 pion - are outputed so `n = 2` so `(2.014 GeV + -1.539 GeV)/2 = 0.2375 GeV = 237.5 MeV` which is close to the 237.14 MeV the reason for the difference is that the actual energy of the input beam is not exactly 2.014 GeV there is some rounding errors with the gui (and the code)
+
