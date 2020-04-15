@@ -114,3 +114,66 @@ Here is a list of the names of particle in QMD:
 * kaon_plus
 * kaon_minus
 * kaon_naught
+
+## Adding Custom Particles
+For full adding of custom particles You will need contenttweaker also installed.
+
+For adding a custom particle the addParticle method must be triggered in preinit for it not to have any errors this is done by creating a separate script that has '#loader preinit' at the top. In this script add your particles with:
+
+* mods.qmd.particle.addParticle(String custom_name, String textureLocation, double mass, double charge, double spin, { boolean weakCharged, boolean coloured})
+
+The texture location is in \resources\contenttweaker\textures\particles\ plus the textureLocation e.g 'particle.png'
+Once created your particle can be used in other scripts via <particle:custom_name>
+
+For setting the in game name and description it can be done by a .lang file in \resources\contenttweaker\lang\ with the variables : qmd.particle.custom_name.name and qmd.particle.custom_name.desc
+
+Other information can be add to the particle after creation like what component particles it is made of:
+
+* mods.qmd.particle.addComponentParticle(IIngredient particle, IIngredient componentParticle)
+
+or what its antiparticle is (otherwise it is its own antiparticle):
+
+* mods.qmd.particle.addAntiParticle(IIngredient particle, IIngredient antiParticle)
+
+### Example
+If you wanted to add a uranium 238 ion and its antiparticle you could do:
+
+In one script:
+
+#loader preinit
+
+mods.qmd.particle.addParticle("u_238_ion", "uranium_238_ion.png", 221740.92, 1.0, 0.0);        
+
+mods.qmd.particle.addParticle("a_u_238_ion", "antiuranium_238_ion.png", 221740.92, -1.0, 0.0);
+
+In another script:
+
+mods.qmd.particle.addComponentParticle(<particle:u_238_ion>, <particle:proton>*92);
+mods.qmd.particle.addComponentParticle(<particle:u_238_ion>, <particle:neutron>*146);
+mods.qmd.particle.addComponentParticle(<particle:u_238_ion>, <particle:electron>*91);
+
+mods.qmd.particle.addComponentParticle(<particle:a_u_238_ion>, <particle:antiproton>*92);
+mods.qmd.particle.addComponentParticle(<particle:a_u_238_ion>, <particle:antineutron>*146);
+mods.qmd.particle.addComponentParticle(<particle:a_u_238_ion>, <particle:positron>*91);
+
+mods.qmd.particle.addAntiParticle(<particle:u_238_ion>, <particle:u_238_ion>);
+
+# Advanced features
+Other things you can do in a script is access some parameters of 
+ParticleStacks:
+
+* <particle:name>.definition
+* <particle:name>.NAME
+* <particle:name>.displayName
+* <particle:name>.meanEnergy
+* <particle:name>.amount
+* <particle:name>.focus
+
+
+or Particles via:
+
+* <particle:name>.definition.NAME
+* <particle:name>.definition.displayName
+* <particle:name>.definition.mass
+* <particle:name>.definition.charge
+* <particle:name>.definition.spin
