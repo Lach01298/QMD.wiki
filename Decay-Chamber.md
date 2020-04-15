@@ -1,4 +1,3 @@
-# Intro 
 Decay Chambers are where you unstable particles to decay.
 
 # Construction
