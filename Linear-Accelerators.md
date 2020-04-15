@@ -16,7 +16,7 @@ Rf Cavities cannot be directly next to each other requiring at least a block spa
 ## Quadrupole Magnet
 Quadrupole Magnets are constructed from 4 Accelerator Electromagnets of the same type around a Accelerator Beam as shown.
 ![2020-01-20_10 18 17](https://user-images.githubusercontent.com/8176057/72690449-a511bb00-3b70-11ea-9ba2-6f521e065df6.png)
-Quadrupoles increase the luminosity (Basically focus/confinement) of the particle beam. Currently Luminosity is used to tell how far a beam can travel. If the beam travels to far in a accelerator it will not output. So more quadrupoles need to be added to compensate the loss in luminosity.In the future luminosity will be more important for colliders. The strength of a quadrupole is determined by the type of electromagnet used to create it.
+Quadrupoles increase the focus (Basically inverse area/confinement) of the particle beam. Currently focus is used to tell how far a beam can travel. If the beam travels to far in a accelerator it will not output. So more quadrupoles need to be added to compensate the loss in focus. The strength of a quadrupole is determined by the type of electromagnet used to create it.
 
 ## Coolers
 each component rf cavity blocks and electromagnet produce heat while operating to get rid of this heat coolers are placed inside the accelerator. They only work if there required rules as shown on the tool tip are meet.
@@ -30,21 +30,21 @@ To choose the particle you want to accelerate you must place a item e.g a canist
 To Start the accelerator just give the controller a redstone signal. Note: this will start the power usage which can be quite high and increase the heating to the max heating. 
 
 ## Particle Energy
-The resulting Particle Energy is calculated using `E=QV` where `Q` is the particles charge and `V` is the accelerators voltage which is the sum of all the RF Cavities (the structure not the block) voltages.
+The resulting Particle Energy is calculated using `E= E_0 +|q|V` where 'E_0' is the starting energy (normally 0 for an Ion source), `q` is the particles charge and `V` is the accelerators voltage which is the sum of all the RF Cavities (the structure not the block) voltages.
 
-## Luminosity 
-The resulting Luminosity is calculated using `L=AS` where `A` is the amount of particles and `S` is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
+## Focus
+The resulting focus is calculated using `f=f_0+Sl+B_q` where `f_0` is the starting focus (normally 0 for an Ion source), `S` is the beam attenuation rate (this can be seen on Beamlines tool tip), `l` is the length of the accelerator and `B_q` is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
 
 ## Power Usage
 `P=p/e` where `p` is sum of all the components Base Power and `e` is the average component efficiency.
 
 ## Max Heating
-`H=H_c+H_e` where `H_c` is sum of all the components Heat Produced and `H_e` is the maximum external heating which is `H_e=T_e*0.001*s` where `T_e` is the environment temperature usually around 300 K and `s` is the surface area of the accelerator.
+`H=H_c+H_e` where `H_c` is sum of all the components Heat Produced and `H_e` is the maximum external heating which is `H_e=T_e*0.001*A` where `T_e` is the environment temperature usually around 300 K and `A` is the surface area of the accelerator.
 
 # Ion Source
-The Ion source must be placed at one end of the beam pointing inwords. Its job is to create the particles from items and put them into the accelerator. Items can be piped into the ion source and it also has a gui for manual access. Ion source recipes can be looked up in JEI. Here is an example:
+The Ion source must be placed at one end of the beam pointing inwards. Its job is to create the particles from items and put them into the accelerator. Items can be piped into the ion source and it also has a gui for manual access. Ion source recipes can be looked up in JEI. Here is an example:
 ![2020-02-10_16 50 22](https://user-images.githubusercontent.com/8176057/74124351-1d2a4880-4c26-11ea-909c-bcc531894469.png)
-A canister of hydrogen creates 100 pu/t of protons.
+A canister of hydrogen creates 100 pu/t of protons with a starting energy of 0 eV and starting focus of 0.
 
 # Control
 
