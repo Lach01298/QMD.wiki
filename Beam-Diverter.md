@@ -13,15 +13,14 @@ For Beam Diverter to function it needs to be cooled to below 10 K. This is done 
 To Start the Beam Diverter just give the controller a redstone signal. Note: this will start the power usage which can be quite high and increase the heating to the max heating. 
 
 ## Maximum Particle Energy
-The Maximum particle energy (in GeV) the Beam Diverter can bend is 'E=(QdR)^2/(2m)' where 'Q' is the particle charge, d is the dipole strength (this depends on what electromagnet you use), 'R' is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and 'm' is the mass of the particle in MeV/c^2.
+The Maximum particle energy (in GeV) the Beam Diverter can bend is `E=(q*B_d*R)^2/(2m)` where `q` is the particle charge, `B_d` is the dipole strength (this depends on what electromagnet you use), `R` is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and 'm' is the mass of the particle in MeV/c^2.
 
 ## Particle Energy loss
-The amount of Energy lost by a particle bent in the Beam Diverter is 'E_loss= E * Q^2/(6*m^4*R^2)' where 'E' is the energy of the particle, 'Q' is the particle charge, 'm' is the mass of the particle in MeV/c^2 and 'R' is the Beam diverters effective radius (this by default is 100 but can be set in the configs).
-
+The amount of Energy lost by a particle bent in the Beam Diverter is `E_loss= E * q^2/(6*m^4*R^2)' 
 Note:the energy loss only occurs when the beam is bent if it goes straight through no energy is lost.
 
-## Luminosity 
-The Beam Luminosity is lost like in Accelerators so make sure that the luminosity is high enough to get through the beam diverter.
+## Focus 
+The Beam Focus is lost like in Accelerators so make sure that the Focus is high enough to get through the beam diverter.
 
 ## Power Usage
 Same as [Linear Accelerator](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators).
