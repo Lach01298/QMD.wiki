@@ -1,4 +1,3 @@
-# Intro 
 Linear Accelerators can operate in one of two modes. The first accelerates particles from a Ion source to high energy. The second accelerates particles put into it to higher energies.
 
 # Construction
