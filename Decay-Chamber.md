@@ -13,10 +13,12 @@ There can be 0 to 3 output beams depending on how the Decay Chamber is construct
 
 
 # Operation
-Unstable Particle beams at feed into the Decay chamber to work. Here is an example:
-
+Unstable Particle beams are feed into the Decay chamber to work. Here is an example:
+![2020-04-15_18 19 45](https://user-images.githubusercontent.com/8176057/79314957-c0108300-7f45-11ea-8a3d-bfa5c07e9b62.png)
+A 20 pu/t 237.41Mev pion + beam decays into 20 antimouns and muon neutrinos. To calculate how many the energy and pu/t of particles outputted we use the same same as equations as in the target Chamber. The focus is the same as the input beams. This example continues in the next section JEI.
 # JEI
-Here is an Decay Chamber recipe in jei.
-![2020-04-15_16 25 44](https://user-images.githubusercontent.com/8176057/79305390-ab78be80-7f36-11ea-9431-f7d9bfa338a0.png)
-In it a neutron decays into proton, electron and electron antineutrino. The amount indicates the amount of particles in the reaction in this case all 1. The energy indicates the amount of energy released to each particle in the decay in this case 262 keV. So if a 500 keV neutron is inputted the initial energy will be split equally to all particles then the energy added so for the proton 500/3 + 262 = 428 keV. The particle Efficiency  tells you the base particle efficiency for the reaction. here is 100% so each neutron creates a proton, electron and electron antineutrino. If it were 50% each each neutron creates half a proton, electron and electron antineutrino so you will need to input at least 2 pu/t of Neutrons to get an output.
+![2020-04-15_18 21 28](https://user-images.githubusercontent.com/8176057/79315153-f77f2f80-7f45-11ea-8d98-97bd015a9b66.png)
+Here we see important information about the recipe.
+The same as in the Target Chamber the pu/t outputted is `a_out = a_in*a*(crossSection*efficiency <=1)` so for the example in the previous section `20*1*(1)= 20` since `(0.99*1.30 > 1)`. THe energy is calculated the same to `E=(E_0+Q)/n` in this case only 1 antimuon and 1 muon neutrino is outputted in the recipe so `n = 2` so `(237.41Mev + 33.899 MeV)/2 = 135.6545 Mev -> 135.654Mev` the last digit is lost because the lowest energy in QMD is 1 keV.
+
 
