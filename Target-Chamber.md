@@ -1,4 +1,3 @@
-# Intro 
 Target Chambers are where you smash particle beams into a fixed target of material to induce nuclear reactions.
 
 # Construction
