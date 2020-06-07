@@ -1,0 +1,5 @@
+At the core of Quantum Minecraft Dynamics are the Accelerator Multiblocks. There are many different types: Linear, synchratron, beam diverter, decelerator (not yet in). 
+All these do different things, but use the same basic principles and materials. Here we go into the basic principles.
+
+## Cooling
+Accelerator need to be cooled as they produce heat. If they overheat while operating some of the overheating components will explode. To cool an accelerator you need to pump in a cold coolant and out a hot coolant. Each coolant has a different temperature this determines the minimum temperature your accelerator can reach. Example Liquid helium is 4 Kelvin (K), Liquid Nitrogen is 70 K. The valid coolants and their temperatures can be seen in JEI. To pump coolant in and out of an accelerator you need at least 2 Accelerator Coolant Vents, one in input mode and one in output mode. The mode can be switched using the nuclearcraft multitool.
