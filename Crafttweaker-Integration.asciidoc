@@ -156,7 +156,7 @@ mods.qmd.particle.addComponentParticle(<particle:a_u_238_ion>, <particle:antipro
 mods.qmd.particle.addComponentParticle(<particle:a_u_238_ion>, <particle:antineutron>*146);
 mods.qmd.particle.addComponentParticle(<particle:a_u_238_ion>, <particle:positron>*91);
 
-mods.qmd.particle.addAntiParticle(<particle:u_238_ion>, <particle:u_238_ion>);
+mods.qmd.particle.addAntiParticle(<particle:u_238_ion>, <particle:a_u_238_ion>);
 
 # Advanced features
 Other things you can do in a script is access some parameters of 
