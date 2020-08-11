@@ -53,6 +53,15 @@ mods.qmd.target_chamber.addRecipe(<particle:tau>, <particle:electron_antineutrin
 
 **Note**: the input particles its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negitive particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
 
+## Beam Dump
+* mods.qmd.beam_dump.addRecipe(IIngredient inputParticle, IIngredient outputFluid, {long maxEnergy})
+* mods.qmd.beam_dump.removeRecipeWithInput(IIngredient inputParticle)
+* mods.qmd.beam_dump.removeAllRecipes()
+
+### Examples 
+mods.qmd.beam_dump.addRecipe(<particle:higgs_boson>^50000, <liquid:water>, 100000)
+
+
 ## Ion Source
 
 * mods.qmd.accelerator_source.addRecipe(IIngredient inputItem, IIngredient outputParticle)
@@ -107,6 +116,8 @@ Here is a list of the names of particle in QMD:
 * antialpha
 * triton
 * antitriton
+* helion
+* antihelion
 * boron_ion
 * pion_plus
 * pion_minus
@@ -114,6 +125,11 @@ Here is a list of the names of particle in QMD:
 * kaon_plus
 * kaon_minus
 * kaon_naught
+* antikaon_naught
+* eta
+* eta_prime
+* charmed_eta
+* bottom_eta
 
 ## Adding Custom Particles
 For full adding of custom particles You will need contenttweaker also installed.
