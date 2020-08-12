@@ -31,7 +31,7 @@ The maximum energy (in GeV) from the Radiation losses `E_r=m(3*VR/|q|)^0.25` whe
 For light particles like the electron this is the major concern.
 
 # Synchrotron Ports 
-Synchrtron accelerators can have one special port installed an Accelerator Sychrotron Port. This port lets out synchrton radiation (High energy photons). The same potion rules as beam ports apply to Synchrtron ports. The amount of pu/t of photons produced is equal to the amount of pu/t of particles going through the synchrotron, the focus is the same as the particles going through the synchrotron and the energy (in MeV) is `E=E_p^3/(2*pi*R*1000^3m^3) ` where `E_p` is the energy (in MeV) of the particle outputted by the synchrotron. 
+Synchrtron accelerators can have one special port installed an Accelerator Sychrotron Port. This port lets out synchrton radiation (High energy photons). The same potion rules as beam ports apply to Synchrtron ports. The amount of pu/t of photons produced is equal to the amount of pu/t of particles going through the synchrotron, the focus is the same as the particles going through the synchrotron and the energy (in MeV) is `E=E_p^3/(2*pi*R*1000^3m^3) ` where `E_p` is the energy (in MeV) of the particle outputted by the synchrotron. Therefore light particles like electrons are the best to use.
 
 Synchrotron Port set up
 ![2020-08-12_20 19 42](https://user-images.githubusercontent.com/8176057/90004624-48771880-dcd9-11ea-834e-64d3040c1908.png)
