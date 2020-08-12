@@ -21,7 +21,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 * mods.qmd.ore_leacher.removeWithInput(IIngredient inputItem, IIngredient inputFluid1, inputFluid2, IIngredient inputFluid3)
 
 ### Examples 
-mods.qmd.ore_leacher.addRecipe(<ore:oreUranium>, <liquid:nitric_acid>*16, <liquid:water>*20, <liquid:sulfuric_acid>*16, <ore:dustUranium>*3,<ore:dustCopper>*2,<ore:dustChromium>, 1.0, 5.0, 0.001)
+mods.qmd.ore_leacher.addRecipe(<ore:oreUranium>, <liquid:nitric_acid>*16, <liquid:water>*20, <liquid:sulfuric_acid>*16, <ore:dustUranium>*3,<ore:dustCopper>*2,<ore:dustChromium>, 1.0, 5.0, 0.001);
 
 
 ## Irradiator
@@ -39,7 +39,7 @@ mods.qmd.ore_leacher.addRecipe(<ore:oreUranium>, <liquid:nitric_acid>*16, <liqui
 * mods.qmd.target_chamber.removeAllRecipes()
 
 ### Examples 
-mods.qmd.target_chamber.addRecipe(<ore:ingotGold>, ((<particle:tau>*10000000)^50000)~2.0, <minecraft:diamond>, <particle:positron>*2, <particle:higgs_boson>, <particle:electron>*2, 53000, 0.53, -20000, 0.001)
+mods.qmd.target_chamber.addRecipe(<ore:ingotGold>, ((<particle:tau>*10000000)^50000)~2.0, <minecraft:diamond>, <particle:positron>*2, <particle:higgs_boson>, <particle:electron>*2, 53000, 0.53, -20000, 0.001);
 
 **Note**: the input particles amount is the amount of particles needed to convert the item, Its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negitive particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
 
@@ -59,7 +59,7 @@ mods.qmd.target_chamber.addRecipe(<particle:tau>, <particle:electron_antineutrin
 * mods.qmd.beam_dump.removeAllRecipes()
 
 ### Examples 
-mods.qmd.beam_dump.addRecipe(<particle:higgs_boson>^50000, <liquid:water>, 100000)
+mods.qmd.beam_dump.addRecipe(<particle:higgs_boson>^50000, <liquid:water>, 100000);
 
 
 ## Ion Source
@@ -69,9 +69,20 @@ mods.qmd.beam_dump.addRecipe(<particle:higgs_boson>^50000, <liquid:water>, 10000
 * mods.qmd.accelerator_source.removeAllRecipes()
 
 ### Examples
-mods.qmd.accelerator_source.addRecipe(<minecraft:iron_hoe>, ((<particle:pion_plus>*30)^500)~0.2)
+mods.qmd.accelerator_source.addRecipe(<minecraft:iron_hoe>, ((<particle:pion_plus>*30)^500)~0.2);
 
 **Note**: the input items durability is used up at 1 per second if the item does not have a durability it will never be used up. The output particles amount is the particle units released per tick, its energy is the starting energy of the particles and its focus is the starting focus of the particles.
+
+## Accelerator cooling
+* mods.qmd.accelerator_cooling.addRecipe(IIngredient inputFluid, IIngredient outputFluid , int heatRemoved) 
+* mods.qmd.accelerator_cooling.removeAllRecipes() 
+* mods.qmd.accelerator_cooling.removeWithOutput(IIngredient outputFluid)
+* mods.qmd.accelerator_cooling.removeWithInput(IIngredient inputItem)
+
+### Examples
+mods.qmd.accelerator_cooling.addRecipe(<liquid:liquid_neon>, <liquid:neon>*64,1000);
+
+**Note**: the temperate the accelerator cools to is dependent on the temperature of the input fluid! 
 
 # Particles
 Here is a list of the names of particle in QMD:
