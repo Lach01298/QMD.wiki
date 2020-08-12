@@ -8,7 +8,7 @@ Left: is a horizontal Beam Diverter, right a vertical beam diverter
 
 
 # Operation
-To Start the Beam Diverter just give the controller a redstone signal. Like Sycrotrons the input and output beam ports can be selected with a redstone pulse see sychrotron for more detail. 
+To Start the Beam Diverter just give the controller a redstone signal. Like Sycrotrons the input and output beam ports can be selected with a redstone pulse see [Synchrotron](https://github.com/Lach01298/QMD/wiki/Synchrotron-Accelerators) for more detail. 
 
 ## Maximum Particle Energy
 The Maximum particle energy (in GeV) the Beam Diverter can bend is `E=(q*B_d*R)^2/(2m)` where `q` is the particle charge, `B_d` is the dipole strength (this depends on what electromagnet you use), `R` is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and 'm' is the mass of the particle in MeV/c^2.
