@@ -1,14 +1,15 @@
 Target Chambers are where you smash particle beams into a fixed target of material to induce nuclear reactions.
 
 # Construction
-Target Chambers are a Cubes of Particle Chamber Casings or glass. They must have 1 input Particle Chamber Beam Port and Particle Chamber Energy Port with the option of Particle Chamber ports for piping items in and out . In the center there must be a Particle Chamber connected to any beam ports via a line of Particle Chamber Beams. Empty Target chamber without outputs shown:
-![2020-01-20_12 05 12](https://user-images.githubusercontent.com/8176057/72691942-28d1a480-3b7d-11ea-8188-1a3ed4f977d9.png)
+Target Chambers are a Cubes of Particle Chamber Casings or Glass. They can be any odd size from 3 to 9 across. They must have only one Particle Chamber Beam Port in input mode but can have from 0 to 3 Beam Ports in output mode. They must have Particle Chamber Energy Port  and can have the option of Particle Chamber ports for piping items in and out . In the centre there must be a Particle Chamber connected to any beam ports via a line of Particle Chamber Beams. 
+Empty 5x5x5 Target chamber without outputs shown:
+![2020-08-12_20 58 39](https://user-images.githubusercontent.com/8176057/90007758-a65a2f00-dcde-11ea-9ed5-cc751c77ff79.png)
 
 ## Detectors
-Detectors can be place in Target Chambers this increases the efficiency of the chamber which speeds up the process of converting items and can make reactions more efficient. For them to work they need to be place within a certain distance from the Target Chamber.
+Detectors can be place in Target Chambers this increases the efficiency of the chamber which speeds up the process of converting items and can make reactions more efficient. For them to work they need to be place within a certain distance from the Target Chamber shown on their tool tip.
 
-Target chamber with detectors in it:
-![2020-01-20_12 08 53](https://user-images.githubusercontent.com/8176057/72692011-aac1cd80-3b7d-11ea-8549-a116858f08d4.png)
+5x5x5 Target chamber with one output Beam Port, one Particle Chamber Port and detectors in it:
+![2020-08-12_21 03 30](https://user-images.githubusercontent.com/8176057/90008368-8d05b280-dcdf-11ea-8018-8c237685abf6.png)
 
 ## Outputs
 There can be 0 to 3 output beams depending on how the Target Chamber is constructed. The Position the output is in relative to the input determines which beam comes out. The beams come out 1 to 3 clockwise from the input and correspond to top to bottom in the Gui of the Target Chamber. But this can be switched by shift right clicking one of the 2 "side" beam ports
