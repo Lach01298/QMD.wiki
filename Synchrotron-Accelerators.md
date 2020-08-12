@@ -1,13 +1,13 @@
 Synchrotron Accelerators accelerate particles put into them to much higher energies.
 
 # Construction
-Synchrotron Accelerators are a square torus of Accelerator Casings or glass that must be 5 wide. They must have a Coolant inlet, outlet and energy port. There must be a continuous ring of Accelerator Beams down the center. The Beam Port inputs and outputs must be placed inline with the beam at the conners with a beam connecting it to the main beam ring. At each corner there must be a dipole magnet.
+Synchrotron Accelerators are a square torus of Accelerator Casings or Glass that must be 5 wide. Like all Accelerators they require Coolant vent in input and output modes and an Energy Port. There must be a continuous ring of Accelerator Beams down the centre. Any Beam Port must be placed on the same level as the beam ring and there must be a beam block connecting it to the beam ring. At each corner and beam port intersection there must be a dipole magnet.
 
 Pictured is a empty Synchrotron Accelerator with out dipoles.
-![2020-01-20_11 19 16](https://user-images.githubusercontent.com/8176057/72691089-bfe72e00-3b76-11ea-8c44-87d23316ba66.png)
+![2020-08-12_17 42 58](https://user-images.githubusercontent.com/8176057/89988737-4efa9580-dcc3-11ea-8c51-364f32beb9c4.png)
 
 With dipoles.
-![2020-01-20_11 22 55](https://user-images.githubusercontent.com/8176057/72691152-43088400-3b77-11ea-8490-84e8adc7dd21.png)
+![2020-08-12_17 50 51](https://user-images.githubusercontent.com/8176057/89989553-6f771f80-dcc4-11ea-9c99-713567460793.png)
 
 Inside the Accelerator there can be 3 types of structure A Radio Frequency (RF) Cavity, a Quadrupole Magnet or a Dipole Magnet.
 ## RF Cavity
