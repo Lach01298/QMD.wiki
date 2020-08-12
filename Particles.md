@@ -8,11 +8,14 @@ A Particles properties can be seen using Jei:
 ![2020-01-20_12 36 34](https://user-images.githubusercontent.com/8176057/72692712-9089ee80-3b81-11ea-9730-2d608e121379.png)
 
 # Particle Stacks
-In QMD particles are stored in "particle stacks" like items in minecraft are stored in "item stacks". But there are major differences between particle stacks and item stacks. Particle Stacks cannot be held by the player they are not items but generally beams of particles.
+In QMD particles are stored in "particle stacks" like items in minecraft are stored in "item stacks". But there are major differences between particle stacks and item stacks. Particle Stacks cannot be held by the player they are not items but generally beams of particles. Particle stacks have 3 properties: Amount, Energy and Focus. Recipes can require certain particles to have certain amounts, energies and focuses. This can be seen in JEI.
 
-Particle stacks have these properties:
-* Amount: in particle units (pu)
-* Mean energy: the average energy of the particles in keV
-* Focus: how focused/compact the particles this can be thought as the inverse area of the beam eg m^-2
+## Amount
+Is the amount of particles measured in particle units (pu). Generally it represents the particle units per tick for example a tungsten filament gives off 100 pu of electrons in a Ion Source this means it gives 100 pu/t. But in recipes like the Target Chamber, Beam Dump and Neutral Containment it is the cumulative amount needed to complete the recipe. For example a recipe that requires 120 kpu will take 1200 ticks to complete with a 100 pu/t input. Increasing pu/t is the hardest property to increase it can only be done with clever manipulation of particles in target chambers and/or decay chambers to create effective "particle multiplier" setups. 
 
-Recipes can require certain particles to have certain amounts, energies and focuses. This can be seen in jei.
+## Energy
+Is the energy of the particles in units of electron volts (eV). For most recipes they require a particles energy to be in a range for example between 10 Mev and 20 MeV. Manipulation of a particles energy is done through accelerators. Linear and Synchrotrons Accelerators increase the energy, while Decelerators lower the energy. Beam Diverters also lower energy if the beam is turned, but the loss in energy is generally very small. See their pages for details.
+
+## Focus
+Is how focused/confined the particles are this can be thought as the inverse area of the beam e.g. m^-2. Focus has 2 functions. One it tells you how far the particles will travel. This is because focus is lost for every block a beam travels. The amount lost is the attenuation rate which can be seen on the tool tips for Beam Blocks and BeamLine pipes (default 0.04 focus per block). If the focus is less than or equal to 0 the beam will not travel any further. The second function of focus is that some recipes require a minimum focus e.g. a recipe might require a focus greater than or equal to 2.0. Focus is increased in accelerators using Quadrupole Magnets structures. See [Accelerators](https://github.com/Lach01298/QMD/wiki/Accelerators) for details.
+
