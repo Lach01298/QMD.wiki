@@ -6,7 +6,7 @@ Empty 5x5x5 Target chamber without outputs shown:
 ![2020-08-12_20 58 39](https://user-images.githubusercontent.com/8176057/90007758-a65a2f00-dcde-11ea-9ed5-cc751c77ff79.png)
 
 ## Detectors
-Detectors can be place in Target Chambers this increases the efficiency of the chamber which speeds up the process of converting items and can make reactions more efficient. For them to work they need to be place within a certain distance from the Target Chamber shown on their tool tip. Detectors add to the power usage of the target chamber. *Note* power is used only when the chamber is running. 
+Detectors can be place in Target Chambers this increases the efficiency of the chamber which speeds up the process of converting items and can make reactions more efficient. For them to work they need to be place within a certain distance from the Target Chamber shown on their tool tip. Detectors add to the power usage of the target chamber. **Note** power is used only when the chamber is running. 
 
 5x5x5 Target chamber with one output Beam Port, one Particle Chamber Port and detectors in it:
 ![2020-08-12_21 03 30](https://user-images.githubusercontent.com/8176057/90008368-8d05b280-dcdf-11ea-8018-8c237685abf6.png)
