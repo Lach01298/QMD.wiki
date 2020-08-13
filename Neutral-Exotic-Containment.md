@@ -11,3 +11,10 @@ To create the materials in the containment just pipe in the low energy particles
 
 Positrons and antiprotons being piped in to make antihydrogen
 ![2020-08-13_12 59 14](https://user-images.githubusercontent.com/8176057/90089503-e95ee580-dd64-11ea-9226-a03f17e32a4f.png)
+
+Example of JEI Recipes
+![2020-08-13_13 03 28](https://user-images.githubusercontent.com/8176057/90089711-68ecb480-dd65-11ea-8ad2-d9cd0f3c0b1a.png)
+
+# Cells
+The material can be put in and extracted via the use of special cells. **These cells must be charged to hold the material**. When the cells are filled with material they will drain power constantly. If they **run out of power they will catastrophically fail!** Make sure to use them up or empty them back into the Neutral Exotic Containment before this happens. Filling and emptying the cell is done simply by putting the filled or empty cell in the input slot of the gui. Cells can also be piped in and out of the Neutral Exotic Containment via the use of Containment Ports. Cell Filling and emptyng recipes are also shown in JEI
+![2020-08-13_13 14 07](https://user-images.githubusercontent.com/8176057/90090264-ec5ad580-dd66-11ea-9006-b2dd0da02901.png)
