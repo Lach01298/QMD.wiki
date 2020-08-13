@@ -1,24 +1,23 @@
-Decay Chambers are where you unstable particles to decay.
+Decay Chambers are where unstable particles decay into other particles.
 
 # Construction
-Decay Chambers are a Cubes of Particle Chamber Casings or glass. They must have one input Particle Chamber Beam Port and Particle Chamber Energy Port. In the center there must be a Particle Chamber Target connected to any beam ports via a line of Particle Chamber Beams. Empty Target chamber without outputs shown:
-![2020-04-15_16 19 43](https://user-images.githubusercontent.com/8176057/79305466-cb0fe700-7f36-11ea-838f-7d206835815f.png)
+Decay Chambers are constructed exactly the same as [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber). 
 
-## Detectors
-Detectors can be place in Decay Chambers to increase the chambers efficiency. For them to work they need to be place within a certain distance from the Particle Chamber.
-![2020-04-15_16 23 44](https://user-images.githubusercontent.com/8176057/79305494-db27c680-7f36-11ea-9319-a0c1b8be5324.png)
+Empty Target chamber without 3 outputs shown:
+![2020-08-13_10 27 47](https://user-images.githubusercontent.com/8176057/90081093-b52cfa00-dd4f-11ea-9181-9797e753fffe.png)
+
+## Detectors 
+Like Target Chambers, detectors can be place in Decay Chambers to increase the chambers efficiency.
+![2020-08-13_10 31 24](https://user-images.githubusercontent.com/8176057/90081243-29679d80-dd50-11ea-8f55-9277286c76e6.png)
 
 ## Outputs
-There can be 0 to 3 output beams depending on how the Decay Chamber is constructed. The Position the output is in relative to the input determines which beam comes out. The beams come out 1 to 3 clockwise from the input and correspond to top to bottom in the Gui of the Decay Chamber. But this can be switched by shift right clicking one of the 2 "side" beam ports
+Like Target Chambers, the sides the particles come out is dependant on the relative position to the input beam. See [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber) for more detail. 
 
 
 # Operation
-Unstable Particle beams are feed into the Decay chamber to work. Here is an example:
-![2020-04-15_18 19 45](https://user-images.githubusercontent.com/8176057/79314957-c0108300-7f45-11ea-8a3d-bfa5c07e9b62.png)
-A 20 pu/t 237.41Mev pion + beam decays into 20 antimouns and muon neutrinos. To calculate how many the energy and pu/t of output beams we use the same equations as in the [Target chamber](https://github.com/Lach01298/QMD/wiki/Target-Chamber). The focus is the same as the input beam. This example continues in the next section JEI.
-# JEI
-![2020-04-15_18 21 28](https://user-images.githubusercontent.com/8176057/79315153-f77f2f80-7f45-11ea-8d98-97bd015a9b66.png)
-Here we see important information about the recipe.
-The same as in the [Target chamber](https://github.com/Lach01298/QMD/wiki/Target-Chamber) the pu/t outputted is `a_out = a_in*a*(crossSection*efficiency <=1)` so for the example in the previous section `20*1*(1)= 20` since `(0.99*1.30 > 1)`. THe energy is calculated the same to `E=(E_0+Q)/n` in this case only 1 antimuon and 1 muon neutrino is outputted in the recipe so `n = 2` so `(237.41Mev + 33.899 MeV)/2 = 135.6545 Mev -> 135.654Mev` the last digit is lost because the lowest energy in QMD is 1 keV.
-
-
+Particle beams are feed into the Decay chamber to work. Here is an example:
+![2020-08-13_10 38 06](https://user-images.githubusercontent.com/8176057/90081599-186b5c00-dd51-11ea-94fd-c48f59a1908a.png)
+A 200 pu/t 30.099 MeV beam of neutrons decays into abeam of protons, electron antineutrinos and electrons each with at 200 pu/t and 10.529 MeV.
+To calculate the energy and pu/t of the output beams we use the same process as in the [Target chamber](https://github.com/Lach01298/QMD/wiki/Target-Chamber). First we look at the JEI recipe:
+![2020-08-13_10 43 59](https://user-images.githubusercontent.com/8176057/90081944-ec9ca600-dd51-11ea-9557-a02dfe376e22.png)
+We see 1 pu of protons, electron antineutrinos  and electrons are released so`n=3` and the energy released is 1.488 MeV so`Q=1.488 MeV`. So the output energy is `E=(E_0+Q)/n=(30.099 MeV + 1.488 MeV)/3=10.529 MeV` which is what we get. For the amount of particles outputted we have`a_out=a_in*a*(crossSection*efficiency <=1)`. We are supply 200 pu of neutrons in so`a_in=200`, the recipe has a cross section of 100% and the chamber has an efficiency of 100%.  So for the proton beam`a=1` thus `200*1*(1.00*1.00)=200` which is what we see.
