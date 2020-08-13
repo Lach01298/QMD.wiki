@@ -1,7 +1,7 @@
 The Neutral Exotic Containment mulitiblock stores neutrally charged exotic materials like antimatter. It not only stores antimatter but is required to make antimatter.
 
 # Construction
-It is either a 7x7x7 or 9x9x9 cube of Containment Casing or Glass. In the centre of each of face side face needs to be either an Containment Beam Port or Containment Laser. It requies 2 of both Containment Beam Port and Containment Laser and each must be same on the opposite side. There must be a Containment Coolant Vent in input and output modes as well as a Containment Energy Port. Inside on the top and bottom there must be a ring of Containment Coils with the sides of the ring one block away from the walls of the Containment. Pictured is  both sizes of  Neutral Exotic Containment
+It is either a 7x7x7 or 9x9x9 cube of Containment Casing or Glass. In the centre of each of face side face needs to be either an Containment Beam Port or Containment Laser. It requires 2 of both Containment Beam Port and Containment Laser and each must be same on the opposite side. There must be a Containment Coolant Vent in input and output modes as well as a Containment Energy Port. Inside on the top and bottom there must be a ring of Containment Coils with the sides of the ring one block away from the walls of the Containment. Pictured is  both sizes of  Neutral Exotic Containment
 ![2020-08-13_12 45 13](https://user-images.githubusercontent.com/8176057/90088712-f11d8a80-dd62-11ea-960b-c18472ef3682.png)
 
 # Operation
@@ -16,5 +16,5 @@ Example of JEI Recipes
 ![2020-08-13_13 03 28](https://user-images.githubusercontent.com/8176057/90089711-68ecb480-dd65-11ea-8ad2-d9cd0f3c0b1a.png)
 
 # Cells
-The material can be put in and extracted via the use of special cells. **These cells must be charged to hold the material**. When the cells are filled with material they will drain power constantly. If they **run out of power they will catastrophically fail!** Make sure to use them up or empty them back into the Neutral Exotic Containment before this happens. Filling and emptying the cell is done simply by putting the filled or empty cell in the input slot of the gui. Cells can also be piped in and out of the Neutral Exotic Containment via the use of Containment Ports. Cell Filling and emptyng recipes are also shown in JEI
+The material can be put in and extracted via the use of special cells. **These cells must be charged to hold the material**. When the cells are filled with material they will drain power constantly. If they **run out of power they will catastrophically fail!** Make sure to use them up or empty them back into the Neutral Exotic Containment before this happens. Filling and emptying the cell is done simply by putting the filled or empty cell in the input slot of the gui. Cells can also be piped in and out of the Neutral Exotic Containment via the use of Containment Ports. Cell Filling and emptying recipes are also shown in JEI
 ![2020-08-13_13 14 07](https://user-images.githubusercontent.com/8176057/90090264-ec5ad580-dd66-11ea-9006-b2dd0da02901.png)
