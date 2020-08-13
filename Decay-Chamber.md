@@ -7,7 +7,7 @@ Empty Target chamber without 3 outputs shown:
 ![2020-08-13_10 27 47](https://user-images.githubusercontent.com/8176057/90081093-b52cfa00-dd4f-11ea-9181-9797e753fffe.png)
 
 ## Detectors 
-Like Target Chambers, detectors can be place in Decay Chambers to increase the chambers efficiency.
+Like Target Chambers, detectors can be place in Decay Chambers to increase the chambers efficiency. For them to work they need to be place within a certain distance from the Particle Chamber Block shown on their tool tip. Detectors add to the power usage of the decay chamber. *Note* power is used only when the chamber is running. 
 ![2020-08-13_10 31 24](https://user-images.githubusercontent.com/8176057/90081243-29679d80-dd50-11ea-8f55-9277286c76e6.png)
 
 ## Outputs
