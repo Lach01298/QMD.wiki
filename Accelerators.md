@@ -31,16 +31,17 @@ Each RF cavity block and electromagnet produce heat while operating. To get rid 
 
 ### Power
 Hovering over the Power bar (left) of the gui will show you the power stored in the accelerator and the power used by the accelerator when on. 
-The power used is `P=p/e` where `p` is sum of all the components base power and `e` is the average component efficiency. The percentage in brackets is `1/e` which is how much of the base power is used.
+The power used is P=p/&epsilon; where p is sum of all the components base power and &epsilon; is the average component efficiency. The percentage in brackets is 1/&epsilon; which is how much of the base power is used.
 
 ### Heating
 There are 2 sources of heating in an accelerator. External heating from the warm environment this depends on where the accelerator is and is always present. And internal heating this heat comes from the components in the accelerator and is only present when the accelerator is turned on.
 
-Hovering over the heat bar (middle) of the gui will show you the heat stored in the accelerator, the cooling rate determined by the coolers in the accelerator, the maximum heating the most heat the accelerator will experience this is the sum of the internal and external heating and the maximum external heating. The external heating is `H_e=(T_e-T_a)*0.005*A` where `T_e`  is the environment temperature usually around 300 K, 'T_a' is the accelerators temperature and `A` is the surface area of the accelerator. The maximum External heating is therefore when `T_a = 0 K`
+Hovering over the heat bar (middle) of the gui will show you the heat stored in the accelerator, the cooling rate determined by the coolers in the accelerator, the maximum heating the most heat the accelerator will experience this is the sum of the internal and external heating and the maximum external heating. The external heating is H<sub>e</sub>=0.005A(T<sub>e</sub>-T<sub>a</sub>) where T<sub>e</sub> is the environment temperature usually around 300 K, T<sub>a</sub> is the accelerators temperature and A is the surface area of the accelerator. The maximum External heating is therefore when T<sub>a</sub> = 0 K
 The Internal Heating is the sum of all the components blocks heats. Components blocks in invalid structures still make heat.
 
 ### Coolant
 Hovering over the coolant bar (right) of the gui will show you the amount of coolant stored, the maximum rate coolant will be used and the maximum amount of hot coolant is produced. The Accelerators coolant tanks (both input and output) can be cleared by holding shift in the gui and pressing the button that appears.
 
 ### Focus
-The resulting focus is calculated using `f=f_0-Sl+B_q` where `f_0` is the input beams focus. For a new beam created from an Ion Source the starting focus is shown in the recipe (normally it is 0). `S` is the beam attenuation rate (this can be seen on Beamlines tool tip), `l` is the length of the accelerator and `B_q` is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
+The resulting focus is calculated using f=f<sub>0</sub>-&alpha;L+B<sub>q</sub> where f<sub>0</sub> is the input beams focus. For a new beam created from an Ion Source the starting focus is shown in the recipe (normally it is 0). &alpha; is the beam attenuation rate (this can be seen on Beamlines tool tip), L is the length of the accelerator and B<sub>q</sub> is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
+
