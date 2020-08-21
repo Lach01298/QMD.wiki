@@ -11,11 +11,11 @@ Left: is a horizontal Beam Diverter, right a vertical beam diverter
 To Start the Beam Diverter just give the controller a redstone signal. Like Sycrotrons the input and output beam ports can be selected with a redstone pulse see [Synchrotron](https://github.com/Lach01298/QMD/wiki/Synchrotron-Accelerators) for more detail. 
 
 ## Maximum Particle Energy
-The Maximum particle energy (in GeV) the Beam Diverter can bend is `E=(q*B_d*R)^2/(2m)` where `q` is the particle charge, `B_d` is the dipole strength (this depends on what electromagnet you use), `R` is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and 'm' is the mass of the particle in MeV/c^2.
+The Maximum particle energy (in GeV) the Beam Diverter can bend is E=(qB<sub>d</sub>R)<sup>2</sup>/(2m) where q is the particle charge, B<sub>d</sub> is the dipole strength (this depends on what electromagnet you use), R is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and m is the mass of the particle in MeV/c^2.
 
 ## Particle Energy loss
-The amount of Energy lost by a particle bent in the Beam Diverter is `E_loss= E * q^2/(6*m^4*R^2)' 
-Note:the energy loss only occurs when the beam is bent if it goes straight through no energy is lost.
+The amount of Energy lost by a particle bent in the Beam Diverter is E<sub>loss</sub>= E * q<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)  
+Note: the energy loss only occurs when the beam is bent if it goes straight through no energy is lost.
 
 ## Focus 
 The Beam Focus is lost like in Accelerators so make sure that the Focus is high enough to get through the beam diverter.
