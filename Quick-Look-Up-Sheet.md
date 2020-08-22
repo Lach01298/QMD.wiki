@@ -30,3 +30,5 @@ Particle output amount: a<sub>out</sub>=a<sub>in</sub>a&Sigma;
 &Sigma;=min(&sigma;&eta;,1)
 
 Particle output energy: E=(E<sub>0</sub>+Q)/n
+
+
