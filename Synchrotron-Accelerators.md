@@ -22,16 +22,16 @@ A Synchrotron Accelerator functions the same as any other accelerator requiring 
 
 
 ## Particle Energy
-The resulting Particle Energy is more complicated to figure out than a Linear Accelerator the energy is limited by 2 factors whichever factor is smaller will be the maximum particle output energy. These factors are from the dipole field strength and the synchrotron radiation losses. 
+The resulting Particle Energy is more complicated to figure out than a Linear Accelerator the energy is limited by 2 factors whichever factor is smaller will be the maximum particle output energy E<sub>max</sub>=min(E<sub>f</sub>,E<sub>r</sub>). These factors are from the dipole field strength and the synchrotron radiation losses. 
  
-The maximum energy (in GeV) from the dipole strength is `E_f=(q*B_d*R)^2/(2*m)` where `q` is the particles charge, `B_d` is the dipole strength which is the sum of the strengths of the dipoles, `R` is the radius of the synchrotron and 'm' is the mass of the particle in MeV/c^2.
+The maximum energy (in GeV) from the dipole strength is E<sub>f</sub>=(qB<sub>d</sub>R)<sup>2</sup>/(2m) where q is the particles charge, B<sub>d</sub> is the dipole strength which is the sum of the strengths of the dipoles, R is the radius of the synchrotron and m is the mass of the particle in MeV/c^2.
 For heavy particles like the proton this is the major concern.
 
-The maximum energy (in GeV) from the Radiation losses `E_r=m(3*VR/|q|)^0.25` where `V` is the accelerator's voltage (in kV).
+The maximum energy (in GeV) from the Radiation losses E<sub>r</sub>=m(3VR/|q|)<sup>0.25</sup> where V is the accelerator's voltage (in kV).
 For light particles like the electron this is the major concern.
 
 # Synchrotron Ports 
-Synchrtron accelerators can have one special port installed an Accelerator Sychrotron Port. This port lets out synchrton radiation (High energy photons). The same potion rules as beam ports apply to Synchrtron ports. The amount of pu/t of photons produced is equal to the amount of pu/t of particles going through the synchrotron, the focus is the same as the particles going through the synchrotron and the energy (in MeV) is `E=E_p^3/(2*pi*R*1000^3*m^3) ` where `E_p` is the energy (in MeV) of the particle outputted by the synchrotron. Therefore light particles like electrons are the best to use.
+Synchrtron accelerators can have one special port installed an Accelerator Sychrotron Port. This port lets out synchrton radiation (High energy photons). The same potion rules as beam ports apply to Synchrtron ports. The amount of pu/t of photons produced is equal to the amount of pu/t of particles going through the synchrotron, the focus is the same as the particles going through the synchrotron and the energy (in MeV) is E<sub>s</sub>=E<sup>3</sup>/(2&pi;R(1000m)<sup>3</sup>) where E is the energy (in MeV) of the particle outputted by the synchrotron. Therefore light particles like electrons are the best to use.
 
 Synchrotron Port set up
 ![2020-08-12_20 19 42](https://user-images.githubusercontent.com/8176057/90004624-48771880-dcd9-11ea-834e-64d3040c1908.png)
