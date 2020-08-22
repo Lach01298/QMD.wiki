@@ -47,7 +47,7 @@ Particle output energy: E=(E<sub>0</sub>+Q)/n
 | Bosons |       |               |                       |             |
 |--------|-------|---------------|-----------------------|-------------|
 | photon | gluon | w_plus_boson  | z_boson               | higgs_boson |
-|        |       | w_minus_boson | electron_antineutrino |             |
+|        |       | w_minus_boson |                       |             |
 
 
 | Baryons    |             |
