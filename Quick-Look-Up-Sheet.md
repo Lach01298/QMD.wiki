@@ -31,4 +31,40 @@ Particle output amount: a<sub>out</sub>=a<sub>in</sub>a&Sigma;
 
 Particle output energy: E=(E<sub>0</sub>+Q)/n
 
+# Particles
 
+| Quarks       |                |                 |                   |               |                  |
+|--------------|----------------|-----------------|-------------------|---------------|------------------|
+| up_quark     | down_quark     | charm_quark     | strange_quark     | top_quark     | bottom_quark     |
+| antiup_quark | antidown_quark | anticharm_quark | antistrange_quark | antitop_quark | antibottom_quark |
+
+
+| Leptons  |          |         |                       |                   |                  |
+|----------|----------|---------|-----------------------|-------------------|------------------|
+| electron | muon     | tau     | electron_neutrino     | muon_neutrino     | tau_neutrino     |
+| positron | antimuon | antitau | electron_antineutrino | muon_antineutrino | tau_antineutrino |
+
+| Bosons |       |               |                       |             |
+|--------|-------|---------------|-----------------------|-------------|
+| photon | gluon | w_plus_boson  | z_boson               | higgs_boson |
+|        |       | w_minus_boson | electron_antineutrino |             |
+
+
+| Baryons    |             |
+|------------|-------------|
+| proton     | neutron     |
+| antiproton | antineutron |
+
+
+| Nuclei/Ions  |            |            |           |           |
+|--------------|------------|------------|-----------|-----------|
+| deuteron     | triton     | helion     | alpha     | boron_ion |
+| antideuteron | antitriton | antihelion | antialpha |           |
+
+
+| Mesons |  |  |
+|-|-|-|
+| pion_plus | kaon_plus | eta |
+| pion_naught | kaon_naught | eta_prime |
+| pion_minus | antikaon_naught | charmed_eta |
+|  | kaon_minus | bottom_eta |
