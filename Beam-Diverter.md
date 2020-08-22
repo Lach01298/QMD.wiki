@@ -14,7 +14,7 @@ To Start the Beam Diverter just give the controller a redstone signal. Like Sycr
 The Maximum particle energy (in GeV) the Beam Diverter can bend is E=(qB<sub>d</sub>R)<sup>2</sup>/(2m) where q is the particle charge, B<sub>d</sub> is the dipole strength (this depends on what electromagnet you use), R is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and m is the mass of the particle in MeV/c^2.
 
 ## Particle Energy loss
-The amount of Energy lost by a particle bent in the Beam Diverter is E<sub>loss</sub>= E * q<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)  
+The amount of Energy lost by a particle bent in the Beam Diverter is E<sub>loss</sub>= Eq<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)  
 Note: the energy loss only occurs when the beam is bent if it goes straight through no energy is lost.
 
 ## Focus 
