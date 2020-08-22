@@ -101,7 +101,7 @@ Here is a list of the names of particle in QMD:
 | Bosons |       |               |                       |             |
 |--------|-------|---------------|-----------------------|-------------|
 | photon | gluon | w_plus_boson  | z_boson               | higgs_boson |
-|        |       | w_minus_boson | electron_antineutrino |             |
+|        |       | w_minus_boson |                       |             |
 
 
 | Baryons    |             |
