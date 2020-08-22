@@ -11,12 +11,12 @@ Inside the Linear Accelerator there can be 2 types of structure A Radio Frequenc
 # Operation
 For Linear Accelerator to function it needs to be cooled below its maxim operating temperature (see [Accelerators](https://github.com/Lach01298/QMD/wiki/Accelerators) for details) and must be supplied enough power.
 
-To create a new particle beam with an ion source you must supply a source item into the Accelerator Ion Source for example a canister of hydrogen. The item will be used up after a certain amount of time (default 300 seconds) while the accelerator is running so it must be continually replaced for the accelerator to continue functioning. 
+To create a new particle beam with an ion source you must supply a source item into the Accelerator Ion Source for example a canister of hydrogen. The item will be used up after a certain amount of time (default 300 seconds) while the accelerator is running so it must be continually replaced for the accelerator to continue functioning. To Start the Linear Accelerator just give the controller a redstone signal. Note: this will start the power usage which can be quite high and increase the heating to the max heating. 
 
-To Start the Linear Accelerator just give the controller a redstone signal. Note: this will start the power usage which can be quite high and increase the heating to the max heating. The output particle energy can be controlled with the strenght of the redstone signal. If a redstone power of 15 (max) is applied to the controller it will output the maximum energy anything less than 15 it will output the corresponding fraction of the maximum energy for example a redstone power of 2 is 2/15= 13.3% of the max energy.
+The output particle energy can be controlled with the strength of the redstone signal according to E=E<sub>max</sub>S<sub>r</sub>/15 where S<sub>r</sub> is the redstone strength. If a redstone strength of 15 (max) is applied to the controller it will output the maximum energy anything less than 15 it will output the corresponding fraction of the maximum energy for example a redstone strength of 2 is 2/15= 13.3% of the max energy.
 
 ### Particle Energy
-The resulting Particle Energy is calculated using `E= E_0 +|q|V` where 'E_0' is the starting energy (normally 0 for an Ion source), `q` is the particles charge and `V` is the accelerators voltage which is the sum of all the RF Cavities (the structure not the block) voltages.
+The resulting Particle Energy is calculated using E<sub>max</sub>= E<sub>0</sub> +|q|V where E<sub>0</sub> is the starting energy (normally 0 for an Ion source), q is the particles charge and V is the accelerators voltage which is the sum of all the RF Cavities (the structure not the block) voltages.
 
 # Ion Source
 The Ion source must be placed at one end of the beam pointing inwards. Its job is to create the particles from items and put them into the accelerator. Items can be piped into the ion source and it also has a gui for manual access. Ion source recipes can be looked up in JEI. Here is an example:
