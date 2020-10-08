@@ -5,7 +5,7 @@ All these do different things, but use the same basic principles and materials. 
 Accelerators need to be cooled as they produce heat. If they overheat while operating, some of the overheating components will explode. To cool an accelerator you need to pipe in a cold coolant and pipe out a hot coolant. Each coolant has a different temperature this determines the minimum temperature your accelerator can reach. Example Liquid helium is 4 Kelvin (K), Liquid Nitrogen is 70 K. The valid coolants and their temperatures can be seen in JEI. To pipe coolant in and out of an accelerator you need at least 2 Accelerator Coolant Vents, one in input mode and one in output mode. The mode can be switched using the nuclearcraft multitool.
 
 ## Construction
- All Accelerators are made out of Accelerator Casing require an Energy Port, a input and output Coolant Vents. Inside each accelerator is a connected like of Beam Blocks that the particles will travel through. Around this beam can be 3 different types of component structures: Radio Frequency (RF) Cavities, Dipole Magnets and Quadrupole Magnets. Around these component structures there are coolers to cool the whole accelerator.
+ All Accelerators are made out of Accelerator Casing require an Energy Port, a input and output Coolant Vents. Inside each accelerator is a connected line of Beam Blocks that the particles will travel through. Around this beam can be 3 different types of component structures: Radio Frequency (RF) Cavities, Dipole Magnets and Quadrupole Magnets. Around these component structures there are coolers to cool the whole accelerator.
 
 ### Radio Frequency Cavities
 A RF cavity is constructed from RF Cavity blocks of the same type in a ring of 8 around the accelerator beam as shown.
