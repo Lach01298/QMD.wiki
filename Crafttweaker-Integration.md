@@ -123,7 +123,9 @@ Here is a list of the names of particle in QMD:
 | pion_minus | antikaon_naught | charmed_eta |
 |  | kaon_minus | bottom_eta |
 
-
+| Other    |   |
+|----------|---|
+| glueball |   |
 
 
 
