@@ -81,7 +81,7 @@ Returns Boolean. Returns if the accelerator has an ion source.
 
 Returns Table with (source_item, particle_type, amount, energy, focus). Returns information about the ion source. The name of the source item, the name of the particle the item produces, the pu/t it makes, the initial energy of the particles, the initial focus of the particle.
 
-* setEnergyPercetage()
+* setEnergyPercetage(int energyPercentage)
 
 Returns Integer. Changes the output particle energy to this percentage of the max energy (For decelerators it outputs the opposite percentage e.g. 15% -> 85% output energy). Can only be between 5 and 100 inclusive or 0 to turn of accelerator entirely. For beam diverters this only turns it on/off. Returns what the EnergyPercetage setting was set to.")
 
@@ -89,7 +89,7 @@ Returns Integer. Changes the output particle energy to this percentage of the ma
 
 Returns Integer. Returns the energyPercentage setting.
 
-* setComputerControlled()
+* setComputerControlled(boolean computerControlled)
 
 Returns boolean. Turns computer controlled mode on/off. With this on accelerator controller ignores redstone. T=Returns what it was set to. 
 
