@@ -15,7 +15,7 @@ Detectors can be place in Collision Chambers this increases the efficiency of th
 # Operation
 Particle beams at the right total energy and focus must be piped into each input port to work. Power must also be supplied.
 Here is an example:
-![2021-02-04_09 33 44](https://user-images.githubusercontent.com/8176057/106818616-a3a82780-66cc-11eb-8b2a-63647d2e0582.png)
+![2021-02-04_10 52 47](https://user-images.githubusercontent.com/8176057/106824536-233af400-66d7-11eb-93fb-bd2dd8c730be.png)
 Here protons at 90 GeV, 100 pu/t and 9.96 focus are being smashed into antiprotons at 130 GeV, 50 pu/t and 5.96 focus. The total energy of the Collison can be calculated using E<sub>t</sub>=2(E<sub>1</sub>E<sub>2</sub>)<sup>0.5</sup> so 2(90 GeV*130 GeV)<sup>0.5</sup> = 216.333 GeV. This is what is shown in the gui.
 
 The Collison makes glueballs, w + bosons, W - bosons and charmed eta mesons (top 2 outputs then bottom 2 outputs) each at 14.091 GeV, 45 pu/t and 5.28 focus. to calculate these numbers we need to look at the recipe in jei:
