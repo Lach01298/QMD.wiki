@@ -43,5 +43,5 @@ The Internal Heating is the sum of all the components blocks heats. Components b
 Hovering over the coolant bar (right) of the gui will show you the amount of coolant stored, the maximum rate coolant will be used and the maximum amount of hot coolant is produced. The Accelerators coolant tanks (both input and output) can be cleared by holding shift in the gui and pressing the button that appears.
 
 ### Focus
-The resulting focus is calculated using f=f<sub>0</sub>-&alpha;L+B<sub>q</sub> where f<sub>0</sub> is the input beams focus. For a new beam created from an Ion Source the starting focus is shown in the recipe (normally it is 0). &alpha; is the beam attenuation rate (this can be seen on Beamlines tool tip), L is the length of the accelerator and B<sub>q</sub> is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
+The resulting focus is calculated using f=f<sub>0</sub>-&alpha;L+|q|B<sub>q</sub> where f<sub>0</sub> is the input beams focus. For a new beam created from an Ion Source the starting focus is shown in the recipe (normally it is 0.2). &alpha; is the beam attenuation rate (this can be seen on Beamlines tool tip), L is the length of the accelerator, q the particles charge and B<sub>q</sub> is the Quadrupole strength of the accelerator which is the sum of the strength of each quadrupole.
 
