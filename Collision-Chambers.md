@@ -27,4 +27,10 @@ To calculate the energy of the beams outputted we do E=(E<sub>t</sub>+Q)/n where
 To calculate the amount of pu/t of each particle we make we use a<sub>out</sub>=amin(a<sub>1</sub>,a<sub>2</sub>)&Sigma; where a is the amount said in the recipe in the case of the w + boson it is one (it also one for the other particles). a<sub>1</sub> and a<sub>2</sub> are the amounts of the input beams. &Sigma;=min(&sigma;&eta;(1-|E<sub>1</sub>-E<sub>2</sub>|/(E<sub>1</sub>+E<sub>2</sub>)),1) where &sigma; is the recipe Cross-Section and &eta; is the chambers efficiency. In our case &sigma;=2% and &eta;=5600% so &Sigma;=min(0.02*56(1-|90 GeV-130 GeV|/(90 GeV-130 GeV)),1)=0.916. Then for the W+ boson `1*min(100,50)*0.916=45.8` which is 45 after rounding down. **Note**: that the energy factor in &sigma; means that having both beams with the same energy i.e. E<sub>1</sub>=E<sub>2</sub> gives you the most particles.
 
 ## Output switching
-By default the collision chambers output ports correspond with the 4 output slots in the gui 
+In the gui the output slots are numbered 1 to 4. 1 at the top left, 2 at the top right, 3 at the bottom left and 4 at the bottom right. **By default** the beam ports on the collision chamber correspond to these like shown:
+
+![output diagram](https://user-images.githubusercontent.com/8176057/106833329-70bf5d00-66e7-11eb-997e-3f80924a856c.png)
+
+This is looking from the top. The black arrows represent the beam ports.  The physical location of the port is labelled A to D, The slot the port corresponds to is labelled with its number . The blue arrow is in the positive direction (either positive X or Z depending on the orientation of the collision chamber). Switching the outputs is done by shift right clicking an output port. **It matters which port you click.** Clicking a port will switch the corresponding output slot with the one clock wise of it (red arrow). So in this starting configuration clicking A will change A:2 and B:1. clicking it again will switch it back to A:1,B:2. 
+
+A more complex example: lets say starting in the default configuration (A:1,B:2,C:3,D:4) you want to switch to (A:3,B:2,C:1,D:4). To do this click C, so now (A:1,B:2,C:4,D:3). Then D, so now (A:3,B:2,C:4,D:1). The finally C again.
