@@ -31,6 +31,15 @@ Particle output amount: a<sub>out</sub>=a<sub>in</sub>a&Sigma;
 
 Particle output energy: E=(E<sub>0</sub>+Q)/n
 
+## Collision Chambers
+Collision energy: E<sub>t</sub>=2(E<sub>1</sub>E<sub>2</sub>)<sup>0.5</sup>
+
+Particle output energy: E=(E<sub>t</sub>+Q)/n
+
+Particle output amount: a<sub>out</sub>=amin(a<sub>1</sub>,a<sub>2</sub>)&Sigma;<sub>c</sub>
+
+&Sigma;<sub>c</sub>=min(&sigma;&eta;(1-|E<sub>1</sub>-E<sub>2</sub>|/(E<sub>1</sub>+E<sub>2</sub>)),1)   
+
 # Particles
 
 | Quarks       |                |                 |                   |               |                  |
@@ -50,17 +59,10 @@ Particle output energy: E=(E<sub>0</sub>+Q)/n
 |        |       | w_minus_boson |                       |             |
 
 
-| Baryons    |             |
-|------------|-------------|
-| proton     | neutron     |
-| antiproton | antineutron |
-
-
-| Nuclei/Ions  |            |            |           |           |
-|--------------|------------|------------|-----------|-----------|
-| deuteron     | triton     | helion     | alpha     | boron_ion |
-| antideuteron | antitriton | antihelion | antialpha |           |
-
+| Baryons    |             |             |             |
+|------------|-------------|-------------|-------------|
+| proton     | neutron     |sigma_plus   |sigma_minus  |
+| antiproton | antineutron |antisigma_plus|sigma_minus |
 
 | Mesons |  |  |
 |-|-|-|
@@ -68,3 +70,14 @@ Particle output energy: E=(E<sub>0</sub>+Q)/n
 | pion_naught | kaon_naught | eta_prime |
 | pion_minus | antikaon_naught | charmed_eta |
 |  | kaon_minus | bottom_eta |
+
+
+| Nuclei/Ions  |            |            |           |           |
+|--------------|------------|------------|-----------|-----------|
+| deuteron     | triton     | helion     | alpha     | boron_ion |
+| antideuteron | antitriton | antihelion | antialpha |           |
+
+| other |
+|--------|
+| glueball |
+
