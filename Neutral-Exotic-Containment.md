@@ -16,5 +16,5 @@ Example of JEI Recipes
 ![2020-08-13_13 03 28](https://user-images.githubusercontent.com/8176057/90089711-68ecb480-dd65-11ea-8ad2-d9cd0f3c0b1a.png)
 
 # Cells
-The material can be put in and extracted via the use of special cells. **These cells must be charged to hold the material**. When the cells are filled with material they will drain power constantly. If they **run out of power they will catastrophically fail!** Make sure to use them up or empty them back into the Neutral Exotic Containment before this happens. Filling and emptying the cell is done simply by putting the filled or empty cell in the input slot of the gui. Cells can also be piped in and out of the Neutral Exotic Containment via the use of Containment Ports. Cell Filling and emptying recipes are also shown in JEI
-![2020-08-13_13 14 07](https://user-images.githubusercontent.com/8176057/90090264-ec5ad580-dd66-11ea-9006-b2dd0da02901.png)
+The material can be put in and extracted via the use of special cells. Filling and emptying the cell is done simply by putting the filled or empty cell in the input slot of the gui. Cells can also be piped in and out of the Neutral Exotic Containment via the use of Containment Ports. Cell Filling and emptying recipes are also shown in JEI
+![2021-02-04_14 13 08](https://user-images.githubusercontent.com/8176057/106839879-2512b080-66f3-11eb-84a4-1efc46959f81.png)
