@@ -14,17 +14,15 @@ This wiki is currently up to date for version 0.11.0 of QMD.
 ## Particle Chamber Multiblocks
 * [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber)
 * [Decay Chambers](https://github.com/Lach01298/QMD/wiki/Decay-Chamber)
+* [Collision Chambers](https://github.com/Lach01298/QMD/wiki/Collision-Chambers)
 * [Beam Dumps](https://github.com/Lach01298/QMD/wiki/Beam-Dump)
-
+ 
 ## Containment Multiblocks
 * [Neutral Exotic Containment](https://github.com/Lach01298/QMD/wiki/Neutral-Exotic-Containment)
 
-## Materials
-* Antimatter
-* Elements and Alloys
-* Fluids
-* Isotopes
-* Items
+## Tools and Weapons
+* [Lepton Cannon](https://github.com/Lach01298/QMD/wiki/Lepton-Cannon)
+* [Gluon Gun](https://github.com/Lach01298/QMD/wiki/Gluon-Gun)
 
 ## Particles
 * [Particles](https://github.com/Lach01298/QMD/wiki/Particles)
@@ -35,11 +33,17 @@ This wiki is currently up to date for version 0.11.0 of QMD.
 * Tungsten Carbide Neutron Reflector
 * Strontium 90 RTG
 
+## Materials
+* Antimatter and exotic substances
+* Elements and Alloys
+* Fluids
+* Isotopes
+* Items
+
 # Planned Features
 * Cryogenic system
 * Fluid mining
-* Collision Chambers 
+
 * Muon catalyzed fusion
 * Accelerator driven subcritical reactors
-* Half life inspired weapons and tools
 * Some science fiction particle physics
