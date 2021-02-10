@@ -71,7 +71,7 @@ Returns Table with (type, amount, energy, focus). Returns synchrotron ports part
 
 * getParticleInfo()
 
-Returns Table with (type, mass, energy, charge, spin, interacts_with_em, interacts_with_weak, interacts_with_stong). Returns information about the particle in the accelerator. The name of the particle, mass in MeV/c^2, charge, spin, does it interact via the electromagnetic force, does it interact via the weak force, does it interact via the strong force.
+Returns Table with (type, mass, energy, charge, spin, interacts_with_em, interacts_with_weak, interacts_with_strong). Returns information about the particle in the accelerator. The name of the particle, mass in MeV/c^2, charge, spin, does it interact via the electromagnetic force, does it interact via the weak force, does it interact via the strong force.
 
 * hasIonSource()
 
