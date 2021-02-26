@@ -45,9 +45,6 @@ Other language Wikis:
 * Items
 
 # Planned Features
-* Cryogenic system
-* Fluid mining
-
 * Muon catalyzed fusion
 * Accelerator driven subcritical reactors
 * Some science fiction particle physics
