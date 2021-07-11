@@ -41,7 +41,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 ### Examples 
 `mods.qmd.target_chamber.addRecipe(<ore:ingotGold>, ((<particle:tau>*10000000)^50000)~2.0, <minecraft:diamond>, <particle:positron>*2, <particle:higgs_boson>, <particle:electron>*2, 53000, 0.53, -20000, 0.001);`
 
-**Note**: the input particles amount is the amount of particles needed to convert the item, Its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negitive particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
+**Note**: the input particles amount is the amount of particles needed to convert the item, Its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negative particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
 
 ## Decay Chamber
 * mods.qmd.decay_chamber.addRecipe(IIngredient inputParticle, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, double crossSection, {long energyReleased, double processRadiation, long maxEnergy})
@@ -51,7 +51,17 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 ### Examples 
 `mods.qmd.target_chamber.addRecipe(<particle:tau>, <particle:electron_antineutrino>, <particle:tua_neutrino>, <particle:electron>, 0.5)`
 
-**Note**: the input particles its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negitive particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
+**Note**: the input particles its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negative particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
+
+## Collision Chamber
+* mods.qmd.collision_chamber.addRecipe(IIngredient inputParticle1, IIngredient inputParticle2, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, IIngredient outputParticle4, long maxEnergy, double crossSection, {long energyReleased, double processRadiation})
+* mods.qmd.collision_chamber.removeRecipeWithInput(IIngredient input1Particle, IIngredient input2Particle)
+* mods.qmd.collision_chamber.removeAllRecipes()
+
+### Examples 
+`mods.qmd.collision_chamber.addRecipe((<particle:proton>^137378000)~5, (<particle:proton>^137378000)~5, <particle:higgs_boson>*2, <particle:sigma_plus>, <particle:kaon_plus>, null,3, 0.01,-249778000)`
+
+**Note**: the minimum particle energy in the range is inputParticle1 energy + inputParticle2 energy. 
 
 ## Beam Dump
 * mods.qmd.beam_dump.addRecipe(IIngredient inputParticle, IIngredient outputFluid, {long maxEnergy})
@@ -69,9 +79,9 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 * mods.qmd.accelerator_source.removeAllRecipes()
 
 ### Examples
-`mods.qmd.accelerator_source.addRecipe(<minecraft:iron_hoe>, ((<particle:pion_plus>*30)^500)~0.2);`
+`mods.qmd.accelerator_source.addRecipe(<minecraft:dirt>, ((<particle:pion_plus>*30)^500)~0.2);`
 
-**Note**: the input items durability is used up at 1 per second if the item does not have a durability it will never be used up. The output particles amount is the particle units released per tick, its energy is the starting energy of the particles and its focus is the starting focus of the particles.
+**Note**: Items are only consumed if the item extends IItemAmount (this is currently only QMD cells).
 
 ## Accelerator cooling
 * mods.qmd.accelerator_cooling.addRecipe(IIngredient inputFluid, IIngredient outputFluid , int heatRemoved) 
