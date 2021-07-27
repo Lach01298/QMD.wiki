@@ -17,8 +17,8 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 
 * mods.qmd.ore_leacher.addRecipe(IIngredient inputItem,IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputfluid3, IIngredient outputItem1, IIngredient outputItem2, IIngredient OutputItem3, {double timeMultiplier, double powerMultiplier, double processRadiation})
 * mods.qmd.ore_leacher.removeAllRecipes()
-* mods.qmd.ore_leacher.removeWithOutput(IIngredient outputItem1, IIngredient  outputItem2, IIngredient  outputItem3)
-* mods.qmd.ore_leacher.removeWithInput(IIngredient inputItem, IIngredient inputFluid1, inputFluid2, IIngredient inputFluid3)
+* mods.qmd.ore_leacher.removeRecipeWithOutput(IIngredient outputItem1, IIngredient  outputItem2, IIngredient  outputItem3)
+* mods.qmd.ore_leacher.removeRecipeWithInput(IIngredient inputItem, IIngredient inputFluid1, inputFluid2, IIngredient inputFluid3)
 
 ### Examples 
 `mods.qmd.ore_leacher.addRecipe(<ore:oreUranium>, <liquid:nitric_acid>*16, <liquid:water>*20, <liquid:sulfuric_acid>*16, <ore:dustUranium>*3,<ore:dustCopper>*2,<ore:dustChromium>, 1.0, 5.0, 0.001);`
@@ -30,8 +30,8 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 **Note**: powerMultiplier doesn't do anything.
 
 * mods.qmd.irradiator.removeAllRecipes() 
-* mods.qmd.irradiator.removeWithOutput(IIngredient outputItem)
-* mods.qmd.irradiator.removeWithInput(IIngredient inputItem)
+* mods.qmd.irradiator.removeRecipeWithOutput(IIngredient outputItem)
+* mods.qmd.irradiator.removeRecipeWithInput(IIngredient inputItem)
 
 ## Target Chamber
 * mods.qmd.target_chamber.addRecipe(IIngredient inputItem, IIngredient inputParticle, IIngredient outputItem, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, long maxEnergy, double crossSection, {long energyReleased, double processRadiation})
