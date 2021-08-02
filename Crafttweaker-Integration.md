@@ -94,10 +94,10 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 
 **Note**: the temperate the accelerator cools to is dependent on the temperature of the input fluid! 
 
-##Nucleosynthesis Chamber
-*mods.qmd.nucleosynthesis_chamber.addRecipe(IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputParticle, IIngredient outputFluid1, IIngredient outputFluid2, long heatRelased, {long maxEnergy})
-*mods.qmd.nucleosynthesis_chamber.removeRecipeWithInput(IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputParticle) 
-*mods.qmd.nucleosynthesis_chamber.removeAllRecipes()
+## Nucleosynthesis Chamber
+* mods.qmd.nucleosynthesis_chamber.addRecipe(IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputParticle, IIngredient outputFluid1, IIngredient outputFluid2, long heatRelased, {long maxEnergy})
+* mods.qmd.nucleosynthesis_chamber.removeRecipeWithInput(IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputParticle) 
+* mods.qmd.nucleosynthesis_chamber.removeAllRecipes()
 
 ### Examples
 `mods.qmd.nucleosynthesis_chamber.addRecipe(<liquid:deuterium>*100, <liquid:deuterium>*100, <particle:muon>*1000, <liquid:tritium>*100, <liquid:hydrogen>*100, 4030, 1000)`
@@ -123,10 +123,10 @@ Here is a list of the names of particle in QMD:
 |        |       | w_minus_boson |                       |             |
 
 
-| Baryons    |             |
-|------------|-------------|
-| proton     | neutron     |
-| antiproton | antineutron |
+| Baryons    |             |                     |                  |                |                 |
+|------------|-------------|---------------------|------------------|----------------|-----------------|
+| proton     | neutron     | delta_plus_plus     | delta_minus      | sigma_plus     | sigma_minus     |
+| antiproton | antineutron | antidelta_plus_plus | anti delta_minus | antisigma_plus | antisigma_minus |
 
 
 | Nuclei/Ions  |            |            |           |           |
