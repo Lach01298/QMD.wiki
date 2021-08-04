@@ -1,19 +1,20 @@
-**Quantum Minecraft Dynamics** (QMD) is a mod that brings some real (and some fictional) Particle Physics to minecraft. This mod is a addon to the fantastic mod Nuclearcraft by Tomdodd4598.
+**Quantum Minecraft Dynamics** (QMD) is a mod that brings some real (and some fictional) Particle Physics to minecraft. This mod is an addon to the fantastic mod Nuclearcraft by Tomdodd4598.
 
-This wiki is currently up to date for version 0.12.3 of QMD.
+This wiki is currently up to date for version 1.0.0-beta of QMD.
 
 Other language Wikis:
 
-[CHS Version丨简体中文翻译](https://github.com/WuzgXY-GitHub/QMD-CHS-Wiki/wiki/%E4%B8%BB%E9%A1%B5)
+[CHS Version丨简体中文翻译](https://github.com/WuzgXY-GitHub/QMD-CHS-Wiki/wiki/%E4%B8%BB%E9%A1%B5) *Not updated for v1.0.0-beta*
 
 ![2020-08-13_13 21 12](https://user-images.githubusercontent.com/8176057/90090643-e1ed0b80-dd67-11ea-96af-651b1e65f65b.png)
 
-# Currently Features
+# Current Features
 ## [Accelerator](https://github.com/Lach01298/QMD/wiki/Accelerators) Multiblocks
 * [Linear Accelerators](https://github.com/Lach01298/QMD/wiki/Linear-Accelerators)
 * [Synchrotron Accelerators](https://github.com/Lach01298/QMD/wiki/Synchrotron-Accelerators)
 * [Beam Diverters](https://github.com/Lach01298/QMD/wiki/Beam-Diverter)
 * [Decelerators](https://github.com/Lach01298/QMD/wiki/Decelerators)
+* [Beam Splitter](https://github.com/Lach01298/QMD/wiki/Beam-Splitter)
 
 ## Particle Chamber Multiblocks
 * [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber)
@@ -23,6 +24,7 @@ Other language Wikis:
  
 ## Containment Multiblocks
 * [Neutral Exotic Containment](https://github.com/Lach01298/QMD/wiki/Neutral-Exotic-Containment)
+* [Nucleosynthesis Chamber](https://github.com/Lach01298/QMD/wiki/Nucleosynthesis-Chamber)
 
 ## Tools and Weapons
 * [Lepton Cannon](https://github.com/Lach01298/QMD/wiki/Lepton-Cannon)
@@ -35,6 +37,7 @@ Other language Wikis:
 * [Ore Leacher](https://github.com/Lach01298/QMD/wiki/Ore-Leacher)
 * [Irradiator](https://github.com/Lach01298/QMD/wiki/Irradiator)
 * Tungsten Carbide Neutron Reflector
+* Hafnium Neutron Shield
 * Strontium 90 RTG
 
 ## Materials
@@ -45,6 +48,5 @@ Other language Wikis:
 * Items
 
 # Planned Features
-* Muon catalyzed fusion
 * Accelerator driven subcritical reactors
 * Some science fiction particle physics
