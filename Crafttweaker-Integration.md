@@ -126,13 +126,13 @@ Here is a list of the names of particle in QMD:
 | Baryons    |             |                     |                  |                |                 |
 |------------|-------------|---------------------|------------------|----------------|-----------------|
 | proton     | neutron     | delta_plus_plus     | delta_minus      | sigma_plus     | sigma_minus     |
-| antiproton | antineutron | antidelta_plus_plus | anti delta_minus | antisigma_plus | antisigma_minus |
+| antiproton | antineutron | antidelta_plus_plus | antidelta_minus  | antisigma_plus | antisigma_minus |
 
 
-| Nuclei/Ions  |            |            |           |           |
-|--------------|------------|------------|-----------|-----------|
-| deuteron     | triton     | helion     | alpha     | boron_ion |
-| antideuteron | antitriton | antihelion | antialpha |           |
+| Nuclei/Ions  |            |            |           |                |
+|--------------|------------|------------|-----------|----------------|
+| deuteron     | triton     | helion     | alpha     | boron_ion      |
+| antideuteron | antitriton | antihelion | antialpha | calcium_48_ion |
 
 
 | Mesons |  |  |
