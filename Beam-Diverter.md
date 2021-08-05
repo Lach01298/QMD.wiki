@@ -11,7 +11,7 @@ Left: is a horizontal Beam Diverter, right a vertical beam diverter
 To Start the Beam Diverter just give the controller a redstone signal. Like Sycrotrons the input and output beam ports can be selected with a redstone pulse see [Synchrotron](https://github.com/Lach01298/QMD/wiki/Synchrotron-Accelerators) for more detail. 
 
 ## Maximum Particle Energy
-The Maximum particle energy (in GeV) the Beam Diverter can bend is E<sub>f</sub>=(qB<sub>d</sub>R)<sup>2</sup>/(2m) where q is the particle charge, B<sub>d</sub> is the dipole strength (this depends on what electromagnet you use), R is the Beam diverters effective radius (this by default is 100 but can be set in the configs) and m is the mass of the particle in MeV/c^2.
+The Maximum particle energy (in GeV) the Beam Diverter can bend is E<sub>f</sub>=(qB<sub>d</sub>R)<sup>2</sup>/(2m) where q is the particle charge, B<sub>d</sub> is the dipole strength (this depends on what electromagnet you use), R is the Beam diverters effective radius (this by default is 160 but can be set in the configs) and m is the mass of the particle in MeV/c^2.
 
 ## Particle Energy loss
 The amount of Energy lost by a particle bent in the Beam Diverter is E<sub>loss</sub>= Eq<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)  
