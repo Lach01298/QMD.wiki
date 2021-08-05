@@ -1,6 +1,6 @@
 **Quantum Minecraft Dynamics** (QMD) is a mod that brings some real (and some fictional) Particle Physics to minecraft. This mod is an addon to the fantastic mod Nuclearcraft by Tomdodd4598.
 
-This wiki is currently up to date for version 1.0.0-beta of QMD.
+This wiki is currently up to date for version 1.0.0-beta2 of QMD.
 
 Other language Wikis:
 
@@ -22,7 +22,7 @@ Other language Wikis:
 * [Collision Chambers](https://github.com/Lach01298/QMD/wiki/Collision-Chambers)
 * [Beam Dumps](https://github.com/Lach01298/QMD/wiki/Beam-Dump)
  
-## Containment Multiblocks
+## Vacuum Chamber Multiblocks
 * [Neutral Exotic Containment](https://github.com/Lach01298/QMD/wiki/Neutral-Exotic-Containment)
 * [Nucleosynthesis Chamber](https://github.com/Lach01298/QMD/wiki/Nucleosynthesis-Chamber)
 
