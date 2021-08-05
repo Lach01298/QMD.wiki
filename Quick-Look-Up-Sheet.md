@@ -1,4 +1,4 @@
-Information on this page is said and explained better in its respective part of the wiki. This is just a place to quickly find something your looking for.
+Information on this page is said and explained better in its respective part of the wiki. This is just a place to quickly find something you're looking for.
 
 # Formulas
 ## Accelerators
@@ -10,19 +10,21 @@ Particle Energy: E=E<sub>max</sub>S<sub>r</sub>/15
 
 Linear Accelerator: E<sub>max</sub>= E<sub>0</sub> +|q|V
 
-Synchroton Accelerator: E<sub>max</sub>=min(E<sub>f</sub>,E<sub>r</sub>)
+Synchrotron Accelerator: E<sub>max</sub>=min(E<sub>f</sub>,E<sub>r</sub>)
 
 Energy from dipole field: E<sub>f</sub>=(qB<sub>d</sub>R)<sup>2</sup>/(2m)
 
 Energy from Radiation losses: E<sub>r</sub>=m(3VR/|q|)<sup>0.25</sup>
 
-Syncrotron Port energy: E<sub>s</sub>=E<sup>3</sup>/(2&pi;R(1000m)<sup>3</sup>)
+Synchrotron Port energy: E<sub>s</sub>=E<sup>3</sup>/(2&pi;R(1000m)<sup>3</sup>)
 
 Decelerator Particle Energy:   E=E<sub>f</sub>(1-S<sub>r</sub>/15)
 
-Beam diverter energy loss: E<sub>loss</sub>= Eq<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)
+Beam diverter, Beam splitter, Decelerator max particle energy: E<sub>max</sub> = (qB<sub>d</sub>R)<sup>2</sup>/(2m)
 
-Environment heating: H<sub>e</sub>=0.005A(T<sub>e</sub>-T<sub>a</sub>)
+Beam diverter/splitter energy loss: E<sub>loss</sub>= Eq<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)
+
+Environment heating: H<sub>e</sub>=0.0025A(T<sub>e</sub>-T<sub>a</sub>)
 
 ## Particle Chambers
 Particle output amount: a<sub>out</sub>=a<sub>in</sub>a&Sigma;   
@@ -38,7 +40,10 @@ Particle output energy: E=(E<sub>t</sub>+Q)/n
 
 Particle output amount: a<sub>out</sub>=amin(a<sub>1</sub>,a<sub>2</sub>)&Sigma;<sub>c</sub>
 
-&Sigma;<sub>c</sub>=min(&sigma;&eta;(1-|E<sub>1</sub>-E<sub>2</sub>|/(E<sub>1</sub>+E<sub>2</sub>)),1)   
+&Sigma;<sub>c</sub>=min(&sigma;&eta;(1-|E<sub>1</sub>-E<sub>2</sub>|/(E<sub>1</sub>+E<sub>2</sub>)),1) 
+
+## Nucleosynthesis Chamber
+Heat production (H/t) = (Recipe heat*beam pu/t)/(Recipe pu)
 
 # Particles
 
