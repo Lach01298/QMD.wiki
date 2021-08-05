@@ -59,10 +59,10 @@ Particle output amount: a<sub>out</sub>=amin(a<sub>1</sub>,a<sub>2</sub>)&Sigma;
 |        |       | w_minus_boson |                       |             |
 
 
-| Baryons    |             |             |             |
-|------------|-------------|-------------|-------------|
-| proton     | neutron     |sigma_plus   |sigma_minus  |
-| antiproton | antineutron |antisigma_plus|sigma_minus |
+| Baryons    |             |             |             |             |             |
+|------------|-------------|-------------|-------------|-------------|-------------|
+| proton     | neutron     |delta_plus_plus  |delta_minus  |sigma_plus   |sigma_minus  |
+| antiproton | antineutron |antidelta_plus_plus|antidelta_minus |antisigma_plus|antisigma_minus |
 
 | Mesons |  |  |
 |-|-|-|
@@ -75,7 +75,7 @@ Particle output amount: a<sub>out</sub>=amin(a<sub>1</sub>,a<sub>2</sub>)&Sigma;
 | Nuclei/Ions  |            |            |           |           |
 |--------------|------------|------------|-----------|-----------|
 | deuteron     | triton     | helion     | alpha     | boron_ion |
-| antideuteron | antitriton | antihelion | antialpha |           |
+| antideuteron | antitriton | antihelion | antialpha | calcium_48_ion |
 
 | other |
 |--------|
