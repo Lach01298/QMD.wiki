@@ -3,7 +3,7 @@ Decay Chambers are where unstable particles decay into other particles.
 # Construction
 Decay Chambers are constructed exactly the same as [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber). 
 
-Empty Target chamber without 3 outputs shown:
+Empty Decay chamber without 3 outputs shown:
 ![2020-08-13_10 27 47](https://user-images.githubusercontent.com/8176057/90081093-b52cfa00-dd4f-11ea-9181-9797e753fffe.png)
 
 ## Detectors 
