@@ -4,7 +4,7 @@ This wiki is currently up to date for version 1.0.0-beta2 of QMD.
 
 Other language Wikis:
 
-[CHS Version丨简体中文翻译](https://github.com/WuzgXY-GitHub/QMD-CHS-Wiki/wiki/%E4%B8%BB%E9%A1%B5) *Not updated for v1.0.0-beta*
+[CHS Version丨简体中文翻译](https://github.com/WuzgXY-GitHub/QMD-CHS-Wiki/wiki/%E4%B8%BB%E9%A1%B5)
 
 ![2020-08-13_13 21 12](https://user-images.githubusercontent.com/8176057/90090643-e1ed0b80-dd67-11ea-96af-651b1e65f65b.png)
 
