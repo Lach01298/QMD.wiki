@@ -8,7 +8,7 @@ Beam Splitters are constructed just like beam diverters, a 5x5x5 cube with casin
 
 # Operation
 The beam splitter works like the other accelerator multiblocks, they turn on with a redstone signal, and keep coolant topped up to prevent explosions.
-Currently (v1.0.0-beta2), the beam splitter doesn't have any special behaviour when a redstone signal strength of less than 15 is applied.
+Currently (v1.0.2), the beam splitter doesn't have any special behaviour when a redstone signal strength of less than 15 is applied.
 
 ## Maximum Energy
 Like in beam diverters, maximum particle beam energy that can be split is E<sub>max</sub> = (q\*B<sub>d</sub>\*R)<sup>2</sup>/(2\*m), where E<sub>max</sub> is in GeV, q is the particle's charge, B<sub>d</sub> is the strength of the dipole, R is the radius (by default 160) and m is the particle's mass in MeV.
