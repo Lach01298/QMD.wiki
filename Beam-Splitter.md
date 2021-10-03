@@ -1,9 +1,7 @@
 Beam Splitter is a multiblock introduced in v1.0.0-beta of QMD. Its purpose is to split an incoming beam of charged particles into two beams of half the pu/t of the original beam.
 
 # Construction
-Beam Splitters are constructed just like beam diverters, a 5x5x5 cube with casings on the exterior, an energy port, two coolant vents and the beam splitter controller, with a vertical or horizontal dipole inside. However, now you need one beam input port and two beam output ports.
-The multiblock can only have one input beam port and two output beam ports.
-Additional ports of either kind must be disabled and toggled on only with redstone. (Warning: Not currently working for beam splitters, as of v1.0.0-beta)
+Beam Splitters are constructed just like beam diverters, a 5x5x5 cube with casings on the exterior, an energy port, two coolant vents and the beam splitter controller, with a vertical or horizontal dipole inside. The beam splitter needs one input beam port, and two output beam ports.
 
 ![](https://cdn.discordapp.com/attachments/745257089357709402/872470725615820830/beamsplitter.png)
 *A complete beam splitter multiblock*
@@ -20,3 +18,9 @@ Beams split in this multiblock lose energy equal to E<sub>lost</sub> = E<sub>inp
 
 ## Focus Loss
 The beams will still lose focus while inside the multiblock, so consider that while using this multiblock in your builds.
+
+## Beam port toggling (NOT WORKING PROPERLY!)
+**Warning: This behavior is not working properly as of v1.0.2 of QMD!**
+Like other multiblocks (eg. beam diverter), you can add more beam ports for beam input and output from other sides of the multiblock. However, the multiblock must always have exactly 1 input port, and exactly 2 output ports.
+
+Beam ports can be toggled between input or output mode when they receive a redstone signal, using sneak + multitool on them.
