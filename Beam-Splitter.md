@@ -21,6 +21,7 @@ The beams will still lose focus while inside the multiblock, so consider that wh
 
 ## Beam port toggling (NOT WORKING PROPERLY!)
 **Warning: This behavior is not working properly as of v1.0.2 of QMD!**
+
 Like other multiblocks (eg. beam diverter), you can add more beam ports for beam input and output from other sides of the multiblock. However, the multiblock must always have exactly 1 input port, and exactly 2 output ports.
 
 Beam ports can be toggled between input or output mode when they receive a redstone signal, using sneak + multitool on them.
