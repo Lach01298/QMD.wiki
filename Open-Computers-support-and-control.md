@@ -34,7 +34,7 @@ Returns Table with (cooling_fluid, cooling, max_coolant_in, max_coolant_out). Re
 
 * getHeatingInfo()
 
-Returns Table with (internal_heating, external_heating, max_external_heating, ambient_temperature). Returns information about the Heating. The heating from accelerator components, the heating from the environment, the maximum heating from the environment and the ambient enviroment temperature.
+Returns Table with (internal_heating, external_heating, max_external_heating, ambient_temperature). Returns information about the Heating. The heating from accelerator components, the heating from the environment, the maximum heating from the environment and the ambient environment temperature.
 
 * getSizeInfo()
 
@@ -47,7 +47,7 @@ Returns Table with (beam_length, beam_radius). Returns information about the bea
 
 * getEnergyInfo()
 
-Returns Table with (energy_required, energy_stored, energy_capacity, energy_efficiency).Returns information energy of the accelerator.how much rf/t, how much rf stored, how much rf it can store and the overall energy efficiency of the accelerator.
+Returns Table with (energy_required, energy_stored, energy_capacity, energy_efficiency). The statistics returned are the RF/t the accelerator uses, the RF currently stored, the maximum RF that can be stored, and the energy efficiency of the accelerator.
 
 * getStats()
 
@@ -59,15 +59,15 @@ Returns Boolean. True if the accelerator has a particle stack
 
 * getInputParticleInfo()
 
-Returns Table with (type, amount, energy, focus). Returns input particle stack parameters. The name of the type the particles, the pu/t of the particles, the energy of the particles in keV and the focus of the particle. **Note**: this is the particles inputted to the accelerator.
+Returns Table with (type, amount, energy, focus). Returns input particle stack parameters. The name of the type of particles, the pu/t of the particles, the energy of the particles in keV and the focus of the particle. **Note**: this is the particles inputted to the accelerator.
 
 * getOutputParticleInfo()
 
-Returns Table with (type, amount, energy, focus). Returns output particle stack parameters. The name of the type the particles, the pu/t of the particles, the energy of the particles in keV and the focus of the particle. **Note**: this is the particles outputted from the accelerator this is seen in the accelerator gui.
+Returns Table with (type, amount, energy, focus). Returns output particle stack parameters. The name of the type of particles, the pu/t of the particles, the energy of the particles in keV and the focus of the particle. **Note**: this is the particles outputted from the accelerator, as seen in the accelerator's GUI.
 
 * getSynchrotronParticleInfo()
 
-Returns Table with (type, amount, energy, focus). Returns synchrotron ports particle stack parameters. The name of the type the particles, the pu/t of the particles, the energy of the particles in keV and the focus of the particle.
+Returns Table with (type, amount, energy, focus). Returns synchrotron port's particle stack parameters. The name of the type of particles, the pu/t of the particles, the energy of the particles in keV and the focus of the particle.
 
 * getParticleInfo()
 
@@ -81,17 +81,17 @@ Returns Boolean. Returns if the accelerator has an ion source.
 
 Returns Table with (source_item, particle_type, amount, energy, focus). Returns information about the ion source. The name of the source item, the name of the particle the item produces, the pu/t it makes, the initial energy of the particles, the initial focus of the particle.
 
-* setEnergyPercetage(int energyPercentage)
+* setEnergyPercentage(int energyPercentage)
 
-Returns Integer. Changes the output particle energy to this percentage of the max energy (For decelerators it outputs the opposite percentage e.g. 15% -> 85% output energy). Can only be between 5 and 100 inclusive or 0 to turn of accelerator entirely. For beam diverters this only turns it on/off. Returns what the EnergyPercetage setting was set to.")
+Returns Integer. Changes the output particle energy to this percentage of the max energy (For decelerators it outputs the opposite percentage e.g. 15% -> 85% output energy). Can only be between 5 and 100 inclusive or 0 to turn of accelerator entirely. For beam diverters this only turns it on/off. Returns what the EnergyPercentage setting was set to.")
 
-* getEnergyPercetage()
+* getEnergyPercentage()
 
 Returns Integer. Returns the energyPercentage setting.
 
 * setComputerControlled(boolean computerControlled)
 
-Returns boolean. Turns computer controlled mode on/off. With this on accelerator controller ignores redstone. T=Returns what it was set to. 
+Returns boolean. Turns computer controlled mode on/off. With this on accelerator controller ignores redstone. Returns what it was set to. 
 
 * isComputerControlled()
 
