@@ -4,7 +4,7 @@ Information on this page is said and explained better in its respective part of 
 ## Accelerators
 RF/t: P=p/&epsilon;
 
-Focus: f=f<sub>0</sub>-&alpha;L+|q|B<sub>q</sub>
+Focus: f=f<sub>0</sub> - (α * (1 + |q|*sqrt(pu/t / 10000)))*L + |q|B<sub>q</sub>
 
 Particle Energy: E=E<sub>max</sub>S<sub>r</sub>/15
 
