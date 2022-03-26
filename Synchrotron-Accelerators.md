@@ -1,7 +1,7 @@
 Synchrotron Accelerators accelerate particles put into them to much higher energies.
 
 # Construction
-Synchrotron Accelerators are a square torus of Accelerator Casings or Glass that must be 5 wide. Like all Accelerators they require a Coolant vent in input and output modes and an Energy Port. There must be a continuous ring of Accelerator Beams down the centre, as shown below. Any Beam Port must be placed on the same level as the beam ring and there must be a beam block connecting it to the beam ring. At each corner and beam port intersection there must be a dipole magnet.
+Synchrotron Accelerators are a square torus of Accelerator Casings or Glass that must be 5 wide. Like all Accelerators they require a Coolant vent in input and output modes and an Energy Port. There must be a continuous ring of Accelerator Beams down the centre, as shown below. Any Beam Port must be placed on the same level as the beam ring and there must be a beam block connecting it to the beam ring. At each corner and beam port intersection there must be a dipole magnet. Lastly, the inside corners of the accelerator must be air!
 
 Pictured is a empty Synchrotron Accelerator without dipoles.
 ![2020-08-12_17 42 58](https://user-images.githubusercontent.com/8176057/89988737-4efa9580-dcc3-11ea-8c51-364f32beb9c4.png)
