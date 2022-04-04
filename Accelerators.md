@@ -37,7 +37,7 @@ The power used is P=p/&epsilon; where p is sum of all the components base power 
 There are 2 sources of heating in an accelerator. External heating from the warm environment, which depends on where the accelerator is and is always present, and internal heating. This heat comes from the components in the accelerator and is only present when the accelerator is turned on.
 
 Hovering over the heat bar (middle) of the gui will show you the heat stored in the accelerator, the cooling rate determined by the coolers in the accelerator, the maximum heating the most heat the accelerator will experience this is the sum of the internal and external heating and the maximum external heating. The external heating is H<sub>e</sub>=0.0025A(T<sub>e</sub>-T<sub>a</sub>) where T<sub>e</sub> is the environment temperature usually around 300 K, T<sub>a</sub> is the accelerators temperature and A is the surface area of the accelerator. The maximum External heating is therefore when T<sub>a</sub> = 0 K
-The Internal Heating is the sum of all the component blocks' heat generation values. Components in invalid structures still make heat.
+The Internal Heating is the sum of all the component blocks' heat generation values.
 
 ### Coolant
 Hovering over the coolant bar (right) of the gui will show you the amount of coolant stored, the maximum rate coolant will be used and the maximum amount of hot coolant is produced. The Accelerators coolant tanks (both input and output) can be cleared by holding shift in the gui and pressing the button that appears.
