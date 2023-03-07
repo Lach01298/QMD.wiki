@@ -125,6 +125,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 
 ## Item Source
 * mods.qmd.item_source.setEmptyItem(IIngredient itemSource, IIngredient itemEmpty)
+
 **Note**: This is used for custom items that are instances of IItemParticleAmount. This sets the item the itemSource turns into when it is used up, for example the Hydrogen Canister turns into an Empty Canister in the accelerator ion source. By default without this IItemParticleAmount items disappear when used up (turn into empty itemstack). This empty item also needs to have a capacity of 0 pu to work properly. 
 
 ### Examples
@@ -260,3 +261,23 @@ or Particles via:
 * <particle:name>.definition.mass
 * <particle:name>.definition.charge
 * <particle:name>.definition.spin
+
+# Adding Custom Items and Multiblock Parts
+This uses the same system as NC custom items and multiblock parts and thus all methods need to be in a script with `#loader nc_preinit` at the top. The textures, blockstates and lang file should go into `\resources\qmd` in their respected folders.
+
+## Custom Accelerator Parts
+*mods.qmd.Registration.registerAcceleratorCooler(String coolerID, int cooling, String rule)
+* mods.qmd.Registration.registerAcceleratorRFCavity(String name, int voltage, double efficiency, int heat, int basePower, int maxTemp)
+* mods.qmd.Registration.registerAcceleratorMagnet(String name, double strength, double efficiency, int heat, int basePower, int maxTemp)
+* mods.qmd.Registration.registerAcceleratorMagnet(String name, double strength, double efficiency, int heat, int basePower, int maxTemp)
+
+## Custom Particle Chamber Parts
+* mods.qmd.Registration.registerParticleChamberDetector(String name, double efficiency, int basePower, int distance, boolean within)
+
+## Custom Vacuum Chamber Parts
+* mods.qmd.Registration.registerVaccuumChamberHeater(String coolerID, int cooling, String rule)
+
+## Custom Source Items
+* mods.qmd.Registration.registerItemSource(String name, int capacity, int stackSize)
+* mods.qmd.Registration.registerItemSource(String name, int capacity, int stackSize, double explosionSize, double radiation)
+
