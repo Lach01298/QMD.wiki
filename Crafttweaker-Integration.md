@@ -33,6 +33,16 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 * mods.qmd.irradiator.removeRecipeWithOutput(IIngredient outputItem)
 * mods.qmd.irradiator.removeRecipeWithInput(IIngredient inputItem)
 
+## Irradiator Fuel
+* mods.qmd.irradiator_fuel.addRecipe(IIngredient inputItem, double speedMultiplier) 
+* mods.qmd.irradiator_fuel.removeFuel(IIngredient inputItem) 
+* mods.qmd.irradiator_fuel.removeAllFuels() 
+
+### Examples
+`mods.qmd.irradiator_fuel.addFuel(<qmd:top_canister>,20.0);`
+
+ **Note**: inputItem should be a item that is an instance of IItemParticleAmount (i.e. an existing or custom source/cell item) for the item to be used up, otherwise the item lasts forever.
+
 ## Target Chamber
 * mods.qmd.target_chamber.addRecipe(IIngredient inputItem, IIngredient inputParticle, IIngredient outputItem, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, long maxEnergy, double crossSection, {long energyReleased, double processRadiation})
 * mods.qmd.target_chamber.removeRecipeWithInput(IIngredient inputItem, IIngredient inputParticle)
@@ -72,16 +82,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 `mods.qmd.beam_dump.addRecipe(<particle:higgs_boson>^50000, <liquid:water>, 100000);`
 
 
-## Ion Source
 
-* mods.qmd.accelerator_source.addRecipe(IIngredient inputItem, IIngredient outputParticle)
-* mods.qmd.accelerator_source.removeRecipeWithInput(IIngredient inputItem)
-* mods.qmd.accelerator_source.removeAllRecipes()
-
-### Examples
-`mods.qmd.accelerator_source.addRecipe(<minecraft:dirt>, ((<particle:pion_plus>*30)^500)~0.2);`
-
-**Note**: Items are only consumed if the item extends IItemAmount (this is currently only QMD cells).
 
 ## Accelerator cooling
 * mods.qmd.accelerator_cooling.addRecipe(IIngredient inputFluid, IIngredient outputFluid , int heatRemoved) 
@@ -102,6 +103,50 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 ### Examples
 `mods.qmd.nucleosynthesis_chamber.addRecipe(<liquid:deuterium>*100, <liquid:deuterium>*100, <particle:muon>*1000, <liquid:tritium>*100, <liquid:hydrogen>*100, 1000, 4030)`
 
+## Nucleosynthesis Chamber Heating
+* mods.qmd.nucleosynthesis_chamber_heater.addRecipe(IIngredient inputFluid, IIngredient outputFluid, int heatRemoved)
+* mods.qmd.nucleosynthesis_chamber_heater.removeRecipeWithInput(IIngredient inputFluid)
+* mods.qmd.nucleosynthesis_chamber_heater.removeRecipeWithOutput(IIngredient outputFluid)  
+* mods.qmd.nucleosynthesis_chamber_heater.removeAllRecipes()
+
+### Examples
+`mods.qmd.nucleosynthesis_chamber_heater.addRecipe(<liquid:mercury>*1, <liquid:hot_mercury>*1, 1, );`
+
+## Ion Source
+
+* mods.qmd.accelerator_source.addRecipe(IIngredient inputItem, IIngredient outputParticle)
+* mods.qmd.accelerator_source.removeRecipeWithInput(IIngredient inputItem)
+* mods.qmd.accelerator_source.removeAllRecipes()
+
+### Examples
+`mods.qmd.accelerator_source.addRecipe(<minecraft:dirt>, ((<particle:pion_plus>*30)^500)~0.2);`
+
+**Note**: inputItem needs to be a item that is an instance of IItemParticleAmount (i.e. an existing or custom source/cell item).
+
+## Item Source
+* mods.qmd.item_source.setEmptyItem(IIngredient itemSource, IIngredient itemEmpty)
+**Note**: This is used for custom items that are instances of IItemParticleAmount. This sets the item the itemSource turns into when it is used up, for example the Hydrogen Canister turns into an Empty Canister in the accelerator ion source. By default without this IItemParticleAmount items disappear when used up (turn into empty itemstack). This empty item also needs to have a capacity of 0 pu to work properly. 
+
+### Examples
+`mods.qmd.item_source.setEmptyItem(<qmd:top_canister>,<qmd:canister>);`
+
+
+## Containment Chamber
+* mods.qmd.containment_chamber.addRecipe(IIngredient inputParticle1, IIngredient inputParticle2, IIngredient outputFluid, {long maxEnergy})
+* mods.qmd.nucleosynthesis_chamber.removeRecipeWithInput(IIngredient inputParticle1, IIngredient inputParticle2) 
+* mods.qmd.nucleosynthesis_chamber.removeAllRecipes()
+
+### Examples
+`mods.qmd.containment_chamber.addRecipe((<particle:proton>*1000)~1.0,(<particle:neutron>*1000)~1.0,<fluid:dueterium>*1, 1000);`
+
+
+## Containment Chamber Cell Filling
+* mods.qmd.containment_chamber_cell_filling.addRecipe(IIngredient inputFluid, IIngredient inputFullCell)
+
+### Examples
+`mods.qmd.containment_chamber_cell_filling.addRecipe(<fluid:lava>*100,<qmd:lava_cell>.withTag({particle_storage: {particle_amount: 100000, particle_capacity: 100000}}));`
+
+**Note**: inputFullCell needs to be a item that is an instance of IItemParticleAmount (i.e. an existing or custom source/cell item) that has a empty item associated with it, for custom items look at `mods.qmd.item_source.setEmptyItem`. inputFullCell also needs to be a **full item with its nbt tag**, you can get this by using `/ct hand` command with the full item in your hand
 
 # Particles
 Here is a list of the names of particle in QMD:
