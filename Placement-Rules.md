@@ -39,6 +39,13 @@ Parts include:
 Special conditions include:
 * `different` this means the types of the specified adjacent parts must be different. This only works for cavities and magnets.
 
+### Examples
+* `three tin coolers`
+* `two different cavity`
+* `one yoke || one cavity`
+* `at most one magnet`
+* `exactly two lapis coolers`
+
 ## Vacuum Chamber Heater Rules
 Parts include:
 * `casing`
@@ -47,6 +54,11 @@ Parts include:
 * `nozzle`
 * `x` `heater` where x is the type this includes `any`
 
+### Examples
+* `one beam && one nozzle`
+* `two casing || one iron heater`
+* `exactly one redstone heater && two iron heaters`
+* `two axial obsidian heaters`
 
 # Other
 ## Particle Chamber Detector Rules
