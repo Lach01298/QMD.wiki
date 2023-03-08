@@ -1,4 +1,4 @@
-Quantum Minecraft Dynamics has Crafttweaker (CT) integration for almost all machines, recipes and processes. On this page is the current list of methods and how to use them.
+Quantum Minecraft Dynamics has Crafttweaker (CT) integration for almost all machines, recipes and processes. On this page is the current list of methods and how to use them. This page is up to date for QMD 1.2
 
 # Syntax
 Since Particles Stacks have more than just an amount associated with them the syntax about that data is slightly different than with Item and Fluid stacks in Normal CT. 
@@ -266,18 +266,38 @@ or Particles via:
 This uses the same system as NC custom items and multiblock parts and thus all methods need to be in a script with `#loader nc_preinit` at the top. The textures, blockstates and lang file should go into `\resources\qmd` in their respected folders.
 
 ## Custom Accelerator Parts
-*mods.qmd.Registration.registerAcceleratorCooler(String coolerID, int cooling, String rule)
+* mods.qmd.Registration.registerAcceleratorCooler(String coolerID, int cooling, String rule)
+rule is in the form of a string the same as in the config.  
+
 * mods.qmd.Registration.registerAcceleratorRFCavity(String name, int voltage, double efficiency, int heat, int basePower, int maxTemp)
+
 * mods.qmd.Registration.registerAcceleratorMagnet(String name, double strength, double efficiency, int heat, int basePower, int maxTemp)
-* mods.qmd.Registration.registerAcceleratorMagnet(String name, double strength, double efficiency, int heat, int basePower, int maxTemp)
+
+### Examples
+`mods.qmd.Registration.registerAcceleratorCooler("steel", 125, "three iron coolers");`
+`mods.qmd.Registration.registerAcceleratorRFCavity("steel", 300, 0.5, 770, 800, 300);`
+`mods.qmd.Registration.registerAcceleratorMagnet("steel", 0.1, 0.5, 0, 0, 300);`
 
 ## Custom Particle Chamber Parts
 * mods.qmd.Registration.registerParticleChamberDetector(String name, double efficiency, int basePower, int distance, boolean within)
 
+### Examples
+`mods.qmd.Registration.registerParticleChamberDetector("a", 0.5, 100, 3, true);`
+
+The boolean `within` toggles whether the placement of the detector must be within (less than or equal to) the int `distance` of a particle chamber block or outside (greater than or equal to) the distance.
+
 ## Custom Vacuum Chamber Parts
 * mods.qmd.Registration.registerVaccuumChamberHeater(String coolerID, int cooling, String rule)
+
+### Examples
+`mods.qmd.Registration.registerVaccuumChamberHeater("steel", 444, "two iron heaters");`
 
 ## Custom Source Items
 * mods.qmd.Registration.registerItemSource(String name, int capacity, int stackSize)
 * mods.qmd.Registration.registerItemSource(String name, int capacity, int stackSize, double explosionSize, double radiation)
 
+### Examples
+`mods.qmd.Registration.registerItemSource("top_canister", 3000000, 16);`
+`mods.qmd.Registration.registerItemSource("antioxygen_cell", 100000, 16, 8.0, 800.0);`
+
+The second method is to create a source item that explodes when left on the ground like a cell, explosionSize is the minecraft explosion size for reference 1 TNT block is 4.0, radiation is the peak amount of radiation released in the gamma flash (the actual radiation depends on the distance from the explosion using the inverse square law).
