@@ -20,7 +20,7 @@ Dipoles bend the path of beams so one must be placed in each corner. Dipoles can
 ### Quadrupole Magnet
 Quadrupole Magnets are constructed from 4 Accelerator Electromagnets of the same type around a Accelerator Beam as shown.
 ![2020-01-20_10 18 17](https://user-images.githubusercontent.com/8176057/72690449-a511bb00-3b70-11ea-9ba2-6f521e065df6.png)
-Quadrupoles increase the focus (Basically inverse area/confinement) of the particle beam. The focus is used to tell how far a beam can travel. If the beam travels too far in a accelerator it will not output. So more quadrupoles need to be added to compensate for the loss in focus. The strength of a quadrupole is determined by the type of electromagnet used to create it.
+Quadrupoles increase the focus (Basically inverse area/confinement) of the particle beam. The focus is used to tell how far a beam can travel. If the beam travels too far in an accelerator it will not output. So more quadrupoles need to be added to compensate for the loss in focus. The strength of a quadrupole is determined by the type of electromagnet used to create it.
 
 ### Coolers
 Each RF cavity block and electromagnet produce heat while operating. To get rid of this heat coolers are placed inside the accelerator. They only work if their required rules are met. These rules are shown on the tool tips of each cooler.
