@@ -4,7 +4,7 @@ Information on this page is said and explained better in its respective part of 
 ## Accelerators
 RF/t: P=p/&epsilon;
 
-Focus: f=f<sub>0</sub> - (α * (1 + |q|*sqrt(pu/t / 10000)))*L + |q|B<sub>q</sub>
+Focus: f = f<sub>0</sub> - (α * (1 + |q|*sqrt(I / I<sub>i</sub>)))*L + |q|*B<sub>q</sub>
 
 Particle Energy: E=E<sub>max</sub>S<sub>r</sub>/15
 
@@ -24,7 +24,7 @@ Beam diverter, Beam splitter, Decelerator max particle energy: E<sub>max</sub> =
 
 Beam diverter/splitter energy loss: E<sub>loss</sub>= Eq<sup>2</sup>/(6m<sup>4</sup>R<sup>2</sup>)
 
-Environment heating: H<sub>e</sub>=0.0025A(T<sub>e</sub>-T<sub>a</sub>)
+Environment heating: H<sub>e</sub>=κA(T<sub>e</sub>-T<sub>a</sub>)
 
 ## Particle Chambers
 Particle output amount: a<sub>out</sub>=a<sub>in</sub>a&Sigma;   
