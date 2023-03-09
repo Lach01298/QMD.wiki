@@ -50,7 +50,7 @@ The Hydrogen/Deuterium recipe requires 817 pu of muons and produces 5493 H when 
 ## Heaters
 The vacuum chamber heaters are required to cool the multiblock while recipes are taking place in it. Vacuum chamber heaters are the equivalent of heatsinks (SFR) or coolant heaters (MSR) for the nucleosynthesis chamber, they have placement rules and provide cooling when these rules are satisfied.
 
-Just like with NCO reactors, overcooling penalties can also apply here, so try to cool as close as you can to the produced heat!
+Just like with NCO reactors, overcooling penalties can also apply here, so try to cool as close as you can to the produced heat! There is a leniency of +- 20 H/t that gives no efficiency penalties. 
 
 Heaters convert mercury to hot mercury at a ratio of 1 H/t = 1 mb/t of hot mercury.
 
