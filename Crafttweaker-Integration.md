@@ -270,8 +270,10 @@ This uses the same system as NC custom items and multiblock parts and thus all m
 rule is in the form of a string the same as in the config.  
 
 * mods.qmd.Registration.registerAcceleratorRFCavity(String name, int voltage, double efficiency, int heat, int basePower, int maxTemp)
+Voltage is in kV, efficiency is between 0 and 1.
 
 * mods.qmd.Registration.registerAcceleratorMagnet(String name, double strength, double efficiency, int heat, int basePower, int maxTemp)
+Strength is in Tesla (T), efficiency is between 0 and 1.
 
 ### Examples
 `mods.qmd.Registration.registerAcceleratorCooler("steel", 125, "three iron coolers");`
