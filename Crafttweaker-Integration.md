@@ -110,7 +110,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 * mods.qmd.nucleosynthesis_chamber_heater.removeAllRecipes()
 
 ### Examples
-`mods.qmd.nucleosynthesis_chamber_heater.addRecipe(<liquid:mercury>*1, <liquid:hot_mercury>*1, 1, );`
+`mods.qmd.nucleosynthesis_chamber_heater.addRecipe(<liquid:mercury>*1, <liquid:hot_mercury>*1, 1);`
 
 ## Ion Source
 
