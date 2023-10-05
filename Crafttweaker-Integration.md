@@ -44,17 +44,19 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
  **Note**: inputItem should be a item that is an instance of IItemParticleAmount (i.e. an existing or custom source/cell item) for the item to be used up, otherwise the item lasts forever.
 
 ## Target Chamber
-* mods.qmd.target_chamber.addRecipe(IIngredient inputItem, IIngredient inputParticle, IIngredient outputItem, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, long maxEnergy, double crossSection, {long energyReleased, double processRadiation})
+* mods.qmd.target_chamber.addRecipe(IIngredient inputItem, IIngredient inputFluid, IIngredient inputParticle, IIngredient outputItem, IIngredient outputFluid, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, long maxEnergy, double crossSection, {long energyReleased})
+* mods.qmd.target_chamber.addRecipe(IIngredient inputItem, IIngredient inputParticle, IIngredient outputItem, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, long maxEnergy, double crossSection, {long energyReleased})
+* mods.qmd.target_chamber.removeRecipeWithInput(IIngredient inputItem, IIngredient inputFluid, IIngredient inputParticle)
 * mods.qmd.target_chamber.removeRecipeWithInput(IIngredient inputItem, IIngredient inputParticle)
 * mods.qmd.target_chamber.removeAllRecipes()
 
 ### Examples 
-`mods.qmd.target_chamber.addRecipe(<ore:ingotGold>, ((<particle:tau>*10000000)^50000)~2.0, <minecraft:diamond>, <particle:positron>*2, <particle:higgs_boson>, <particle:electron>*2, 53000, 0.53, -20000, 0.001);`
+`mods.qmd.target_chamber.addRecipe(<ore:ingotGold>, null, ((<particle:tau>*10000000)^50000)~2.0, <minecraft:diamond>, null, <particle:positron>*2, <particle:higgs_boson>, <particle:electron>*2, 53000, 0.53, -20000);`
 
 **Note**: the input particles amount is the amount of particles needed to convert the item, Its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negative particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
 
 ## Decay Chamber
-* mods.qmd.decay_chamber.addRecipe(IIngredient inputParticle, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, double crossSection, {long energyReleased, double processRadiation, long maxEnergy})
+* mods.qmd.decay_chamber.addRecipe(IIngredient inputParticle, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, double crossSection, {long maxEnergy})
 * mods.qmd.decay_chamber.removeRecipeWithInput(IIngredient inputParticle)
 * mods.qmd.decay_chamber.removeAllRecipes()
 
@@ -64,7 +66,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 **Note**: the input particles its energy is the minimum energy and its focus is the minimum focus. The output particles amount is the max amount/t released per input particle/t. The convention(i.e not required but recommended) is that positive particles are in outputParticle1, neutral particles in outputParticle2 and negative particles in outputParticle3. This is because outputParticle2 can't be steered so will always come out the back of the chamber.
 
 ## Collision Chamber
-* mods.qmd.collision_chamber.addRecipe(IIngredient inputParticle1, IIngredient inputParticle2, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, IIngredient outputParticle4, long maxEnergy, double crossSection, {long energyReleased, double processRadiation})
+* mods.qmd.collision_chamber.addRecipe(IIngredient inputParticle1, IIngredient inputParticle2, IIngredient outputParticle1, IIngredient outputParticle2, IIngredient outputParticle3, IIngredient outputParticle4, long maxEnergy, double crossSection, {long energyReleased})
 * mods.qmd.collision_chamber.removeRecipeWithInput(IIngredient input1Particle, IIngredient input2Particle)
 * mods.qmd.collision_chamber.removeAllRecipes()
 
@@ -149,6 +151,14 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 
 **Note**: inputFullCell needs to be a item that is an instance of IItemParticleAmount (i.e. an existing or custom source/cell item) that has a empty item associated with it, for custom items look at `mods.qmd.item_source.setEmptyItem`. inputFullCell also needs to be a **full item with its nbt tag**, you can get this by using `/ct hand` command with the full item in your hand
 
+## Mass Spectrometer
+* mods.qmd.mass_spectrometer.addRecipe(IIngredient inputItem, IIngredient inputFluid, IIngredient outputItem1, IIngredient outputItem2, IIngredient outputItem3, IIngredient outputItem4, IIngredient outputFluid1, IIngredient outputFluid2, IIngredient outputFluid3, IIngredient outputFluid4, {double timeMultiplier})
+* mods.qmd.mass_spectrometer.removeRecipeWithInput(IIngredient inputItem, IIngredient inputFluid)
+* mods.qmd.mass_spectrometer.removeRecipeWithOutput(IIngredient outputItem1, IIngredient outputItem2, IIngredient outputItem3, IIngredient outputItem4, IIngredient outputFluid1, IIngredient outputFluid2, IIngredient outputFluid3, IIngredient outputFluid4)
+* mods.qmd.mass_spectrometer.removeAllRecipes()
+
+### Examples
+`mods.qmd.mass_spectrometer.addRecipe(<minecraft:stick>, null, null, <ore:dustGraphite>, null, IIngredient outputItem4, <fluid:hydrogen>*1000, null, <fluid:nitrogen>*1000, <fluid:oxygen>*1000, 2.0);`
 # Particles
 Here is a list of the names of particle in QMD:
 
@@ -273,6 +283,8 @@ rule is in the form of a string the same as in the config.
 
 
 * mods.qmd.Registration.registerAcceleratorMagnet(String name, double strength, double efficiency, int heat, int basePower, int maxTemp)
+
+* mods.qmd.Registration.registerIonSource(String name, double particleOutputMultiplier, double outputFocus, int basePower)
 
 Voltage is in kV, strength is in Tesla (T), maxTemp is in Kelvin (K), efficiency is between 0 and 1.
 
