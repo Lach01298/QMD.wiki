@@ -14,6 +14,7 @@ Other language Wikis:
 * [Beam Diverters](https://github.com/Lach01298/QMD/wiki/Beam-Diverter)
 * [Decelerators](https://github.com/Lach01298/QMD/wiki/Decelerators)
 * [Beam Splitter](https://github.com/Lach01298/QMD/wiki/Beam-Splitter)
+* [Mass Spectrometer](https://github.com/Lach01298/QMD/wiki/Mass-Spectrometer)
 
 ## Particle Chamber Multiblocks
 * [Target Chambers](https://github.com/Lach01298/QMD/wiki/Target-Chamber)
