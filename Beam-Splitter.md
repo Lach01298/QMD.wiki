@@ -3,7 +3,8 @@ Beam Splitter is a multiblock introduced in v1.0.0-beta of QMD. Its purpose is t
 # Construction
 Beam Splitters are constructed just like beam diverters, a 5x5x5 cube with casings on the exterior, an energy port, two coolant vents and the beam splitter controller, with a vertical or horizontal dipole inside. The beam splitter needs one input beam port, and two output beam ports.
 
-![](https://cdn.discordapp.com/attachments/745257089357709402/872470725615820830/beamsplitter.png)
+![beamsplitter](https://github.com/Lach01298/QMD/assets/63863162/478e52cb-732d-4a1f-9048-348ca868f148)
+
 *A complete beam splitter multiblock*
 
 # Operation
