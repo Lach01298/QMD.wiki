@@ -7,12 +7,15 @@ To build the multiblock, first build a frame of vacuum chamber casings that is 1
 
 ## Components
 Inside the multiblock's frame, place vacuum chamber beam blocks in an arch as shown below, then attach vacuum chamber plasma nozzles towards the inside of the multiblock, with the circle being towards the player.
-![](https://cdn.discordapp.com/attachments/745257089357709402/872492521664692244/fusion5.png)
+![fusion5](https://github.com/Lach01298/QMD/assets/63863162/f053df78-fb67-4aaf-bd78-6aa34e00fb92)
+
 *The multiblock with the frame, the beam and the plasma nozzles.*
 
 Lastly, place vacuum chamber plasma glass between the two nozzles, in a + formation without the middle.
-![](https://cdn.discordapp.com/attachments/745257089357709402/872493198801526864/fusion6.png)
+![fusion6](https://github.com/Lach01298/QMD/assets/63863162/32f050b0-3172-4ef9-977a-47b6076af308)
+
 *Angled view of the chamber with all of our placed components so far.*
+
 
 ## Ports
 You will need four fluid ports (2 in + 2 out) and one beam input port. All inputs must be on the same side, likewise for the outputs. Inputs can also be on the right side, and outputs on the left side (ie. opposite to what the image below shows)
@@ -22,19 +25,21 @@ You will also need a nucleosynthesis chamber controller, two vacuum chamber cool
 Optionally, redstone ports can also be added to the multiblock to allow for enhanced safety and prevent explosions.
 
 The image below shows placement of the various ports. (Fluid ports are rotated to show they are fluid ports, normally they face outwards)
+![fusion7](https://github.com/Lach01298/QMD/assets/63863162/7df328a0-f313-4ade-9cd0-dd35ea84a555)
 
-![](https://cdn.discordapp.com/attachments/745257089357709402/872493991541760032/fusion7.png)
 *Multiblock with components and ports.*
 
 
 ## Finalising the multiblock
 The multiblock now is almost done. You can fill the remaining gaps in the casing with vacuum chamber glass or casing block. After you've done this, the multiblock should look like this:
-![](https://cdn.discordapp.com/attachments/745257089357709402/872455995278905394/fusion1.png)
+![fusion1](https://github.com/Lach01298/QMD/assets/63863162/4ac843f9-28ff-48f5-9210-03eca7a388e0)
+
 *Multiblock without heaters*
 
 For the multiblock to form, you will need to place vacuum chamber heaters, to connect the topmost plasma glass to the rest of the multiblock.
 More on heaters later!
-![](https://cdn.discordapp.com/attachments/745257089357709402/872500158099759104/fusion8.png)
+![fusion8](https://github.com/Lach01298/QMD/assets/63863162/bd191953-5d28-43ed-80b5-befeaf0dc220)
+
 *Final multiblock with heaters.*
 
 
@@ -58,8 +63,8 @@ Heaters convert mercury to hot mercury at a ratio of 1 H/t = 1 mb/t of hot mercu
 A multiblock that has enough energy, magnet coolant (liquid nitrogen is recommended), mercury, and the right fluids-particle combination, it performs fusion (or nucleosynthesis), while also heating up mercury!
 Hot mercury can be used in a turbine to generate power (temporary until heat exchangers are added), at a rate of 512 RF/mb and ideal expansion 400%.
 Once passed through a turbine, it cools down to regular mercury and can be input into the multiblock to complete a loop.
+![fusion2](https://github.com/Lach01298/QMD/assets/63863162/12f5364c-443c-4ca2-8d3c-ee2ebc9ec8dd)
 
-![](https://cdn.discordapp.com/attachments/745257089357709402/872462000242970634/fusion2.png)
 *Working multiblock*
 
 # Precautions
@@ -67,8 +72,10 @@ Once passed through a turbine, it cools down to regular mercury and can be input
 2) NEVER, and I mean, ***NEVER***, break the multiblock while it is running.
 
 If you don't follow the above precautions...
-![](https://cdn.discordapp.com/attachments/745257089357709402/872463587405340702/fusion3.png)
+![fusion3](https://github.com/Lach01298/QMD/assets/63863162/d4226ff2-65cc-489d-ac7d-21e1183de3de)
+
 *Multiblock overheated...*
 
-![](https://cdn.discordapp.com/attachments/745257089357709402/872465118242435112/fusion4.png)
+![fusion4](https://github.com/Lach01298/QMD/assets/63863162/f80dedf8-934e-488c-8122-618712b635b0)
+
 *Don't aim your gluon gun at your nucleosynthesis chamber!*
