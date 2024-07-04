@@ -1,16 +1,15 @@
-Open computers can be used to read information from and control accelerators. to use OC with accelerators simply place a Accelerator Computer Port in the wall of the accelerator and hook a computer up to it. All commands are component commands. you can test them out in the lua prompt using `component.qmd_accelerator.` Here is what commands are available. 
-
+OpenComputers can be used to read information from, and control accelerators. To connect a computer with an accelerator, you need to place the `Accelerator Computer Port` block into the casing of the accelerator. All methods are component methods, and can be accessed via `component.qmd_accelerator`. Try them out in the Lua interpreter! Below you can find a list of all the methods, their syntax, and what do they return.
 * getBeamInfo()
 
 Returns Table with (beam_length, beam_radius). Returns information about the beamline in the accelerator.
 
 * getBeamPortMode(int x, int y, int z)
 
-Returns string. Returns beam port at (x,y,z) mode. Returns `invalid` if invalid beam port otherwise either `input`, `output` or `disabled`.
+Returns string. Returns the mode of the beam port at (x,y,z). Returns `invalid` if the position doesn't have a beam port, otherwise returns `input`, `output` or `disabled`.
 
 * getBeamPortSwitchMode(int x, int y, int z)
 
-Returns String. Returns beam port at (x,y,z) switch mode. Returns `invalid` if invalid beam port otherwise either `input` or `output`.
+Returns String. Returns to what mode will the beam port at (x,y,z) will switch to when it is asked to switch modes. Returns `invalid` if position doesn't have a beam port, otherwise returns either `input` or `output`.
 
 * getCoolingInfo()
 
@@ -22,11 +21,11 @@ Returns Table with (energy_required, energy_stored, energy_capacity, energy_effi
 
 * getEnergyPercentage()
 
-Returns Integer. Returns the energyPercentage setting.
+Returns Number. Returns the energyPercentage setting.
 
 * getHeatBufferInfo()
 
-Returns Table with (stored_heat, heat_capacity). Returns information about the heat buffer. The amount of heat stored and it capacity.
+Returns Table with (stored_heat, heat_capacity). Returns information about the heat buffer, the heat currently stored and the maximum heat that can be stored.
 
 * getHeatingInfo()
 
@@ -42,15 +41,15 @@ Returns Table with (source_item, particle_type, amount, energy, focus). Returns 
 
 * getNumberOfDipole()
 
-Returns Integer. Returns the number of dipole magnets in the accelerator.
+Returns Number. Returns the number of dipole magnets in the accelerator.
 
 * getNumberOfRfCavity()
 
-Returns Integer. Returns the number of RF cavities in the accelerator.
+Returns Number. Returns the number of RF cavities in the accelerator.
 
 * getNumberOfQuadrupole()
 
-Returns Integer. Returns the number of quadrupole magnets in the accelerator.
+Returns Number. Returns the number of quadrupole magnets in the accelerator.
 
 * getOutputParticleInfo()
 
@@ -66,7 +65,7 @@ Returns Table with (x_length, y_length, z_length, volume, surface_area). Returns
 
 * getStats()
 
-Returns Table with (accelerating_voltage, dipole_strength, quadrupole_strength, input_particle_min_energy).Returns information statsistics of the accelerator. Its accelerating voltage in kV, its dipole strength, its quadrupole strength and the minimum energy that a particle requires to be but into the accelerator in keV.
+Returns Table with (accelerating_voltage, dipole_strength, quadrupole_strength, input_particle_min_energy). Returns statistics about the accelerator, such as the accelerating voltage in kV, the dipole and quadrupole strengths, and the minimum energy required for input particles in keV.
 
 * getSynchrotronParticleInfo()
 
@@ -74,7 +73,7 @@ Returns Table with (type, amount, energy, focus). Returns synchrotron port's par
 
 * getTemperature()
 
-Returns Integer. Returns the temperature of the accelerator.
+Returns Number. Returns the temperature of the accelerator.
 
 * hasIonSource()
 
@@ -86,7 +85,7 @@ Returns Boolean. True if the accelerator has a particle stack
 
 * isAcceleratorOn()
 
-Returns Boolean. Returns if the accelerator is on else false.
+Returns Boolean. True if the accelerator is on.
 
 * isBeamPort(int x, int y, int z)
 
@@ -94,22 +93,22 @@ Returns Boolean. Returns if position (x,y,z) is a beam port.
 
 * isComplete()
 
-Returns Boolean. Returns if the accelerator is complete else false.
+Returns Boolean. True if the accelerator is complete.
 
 * isComputerControlled()
 
-Returns Boolean. Returns if accelerator is in computer controlled mode
+Returns Boolean. Returns if the accelerator is in computer controlled mode.
 
 * setComputerControlled(boolean computerControlled)
 
-Returns boolean. Turns computer controlled mode on/off. With this on accelerator controller ignores redstone. Returns what it was set to. 
+Returns boolean. Turns computer controlled mode on/off. When computer controlled mode is on, accelerator ignores redstone control. Returns the value of `computerControlled`.
 
 * setEnergyPercentage(int energyPercentage)
 
-Returns Integer. Changes the output particle energy to this percentage of the max energy (For decelerators it outputs the opposite percentage e.g. 15% -> 85% output energy). Can only be between 5 and 100 inclusive or 0 to turn of accelerator entirely. For beam diverters this only turns it on/off. Returns what the EnergyPercentage setting was set to.
+Returns Number. This method sets the output energy of the accelerator to `energyPercentage` % of the accelerator's maximum energy. For decelerators, the particle is decelerated to the complement of `energyPercentage` % (eg. `energyPercentage` = 15 means particles are decelerated to (100 - 15) = 85% of their input energy). The percentage can be a whole number between 5 and 100 (both inclusive), or 0 to turn the accelerator off. If this method is used in a beam diverter, the diverter simply turns off or on.
 
-* swichBeamPort(int x, int y, int z)
+* switchBeamPort(int x, int y, int z)
 
-Returns Boolean. Returns if the beam port at (x,y,z)  mode was switched.
+Returns Boolean. Returns whether switching the mode of the beam port at (x,y,z) was successful.
 
 
