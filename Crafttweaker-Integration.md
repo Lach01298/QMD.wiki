@@ -158,7 +158,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 * mods.qmd.mass_spectrometer.removeAllRecipes()
 
 ### Examples
-`mods.qmd.mass_spectrometer.addRecipe(<minecraft:stick>, null, null, <ore:dustGraphite>, null, IIngredient outputItem4, <fluid:hydrogen>*1000, null, <fluid:nitrogen>*1000, <fluid:oxygen>*1000, 2.0);`
+`mods.qmd.mass_spectrometer.addRecipe(<minecraft:stick>, null, null, <ore:dustGraphite>, null, null, <fluid:hydrogen>*1000, null, <fluid:nitrogen>*1000, <fluid:oxygen>*1000, 2.0);`
 # Particles
 Here is a list of the names of particle in QMD:
 
