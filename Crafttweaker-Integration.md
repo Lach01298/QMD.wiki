@@ -159,6 +159,26 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 
 ### Examples
 `mods.qmd.mass_spectrometer.addRecipe(<minecraft:stick>, null, null, <ore:dustGraphite>, null, null, <fluid:hydrogen>*1000, null, <fluid:nitrogen>*1000, <fluid:oxygen>*1000, 2.0);`
+
+## Atmosphere collector
+* mods.qmd.atmosphere_collector.addRecipe(String biomeList, String dimesionIDList, IIngredient outputFluid)
+* mods.qmd.atmosphere_collector.removeAllRecipes();
+
+### Examples
+`mods.qmd.atmosphere_collector.addRecipe("minecraft:ocean,minecraft:hell","0,-1",<liquid:water>*1000);`
+
+**Note**: biomeList must be a single string of biome registry names separated by commas e.g. "minecraft:plains,nucleacraft:wasteland". dimesionIDList must be a single string of dimension ids separated by commas e.g. for the overworld and the nether: "0,-1".
+
+## Liquid collector
+* mods.qmd.liquid_collector.addRecipe(String blockList, String biomeList, String dimesionIDList, IIngredient outputFluid)
+* mods.qmd.liquid_collector.removeAllRecipes();
+
+### Examples
+`mods.qmd.liquid_collector.addRecipe("minecraft:sand:1,minecraft:dirt","minecraft:ocean,minecraft:hell","0,-1",<liquid:lava>*1000);`
+
+**Note**: blockList must be a single string of block registry names separated by commas e.g. "minecraft:sand:1,minecraft:dirt". biomeList must be a single string of biome registry names separated by commas e.g. "minecraft:plains,nucleacraft:wasteland". dimesionIDList must be a single string of dimension ids separated by commas e.g. for the overworld and the nether: "0,-1".
+
+
 # Particles
 Here is a list of the names of particle in QMD:
 
