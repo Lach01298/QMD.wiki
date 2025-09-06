@@ -73,7 +73,7 @@ Notation is the same system as Nuclearcraft. Variables in {} are optional
 ### Examples 
 `mods.qmd.collision_chamber.addRecipe((<particle:proton>^137378000)~5, (<particle:proton>^137378000)~5, <particle:higgs_boson>*2, <particle:sigma_plus>, <particle:kaon_plus>, null,3, 0.01,-249778000)`
 
-**Note**: the minimum particle energy in the range is inputParticle1 energy + inputParticle2 energy. 
+**Note**: the minimum particle energy in the range is inputParticle1's energy. inputParticle2's energy should also be the same as inputParticle1's. 
 
 ## Beam Dump
 * mods.qmd.beam_dump.addRecipe(IIngredient inputParticle, IIngredient outputFluid, {long maxEnergy})
