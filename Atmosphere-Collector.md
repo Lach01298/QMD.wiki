@@ -1,7 +1,8 @@
 # Atmosphere Collector
-The atmosphere collector is a machine that collects the atmosphere around it at the cost of power, depending on the amount of air spaces in a 5x5x5 cube centered on itself, as seen in the following image:
-![An Atmosphere collector's range](https://github.com/user-attachments/assets/1158fa16-aac2-43cc-ace9-40297305d93b)
-It is the intended way to obtain gases such as nitrogen, helium, argon and neon.
+The atmosphere collector is a machine that collects the atmosphere around it at the cost of power, depending on the amount of air spaces in a 5x5x5 cube, with the collector being in the center of the bottom face of the cube, as seen in the image below:
+![An Atmosphere collector's range](https://github.com/user-attachments/assets/28e16127-d75b-4ebf-af58-5f80aab897f9)
+
+The atmosphere collector is primarily used to obtain nitrogen, helium, neon and argon.
 
 # Operation
 The atmosphere collector, by default, uses up 100 RF/t to collect up to 1 B/t of compressed air, and can hold up to 32 B of collected fluid.
