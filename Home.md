@@ -1,8 +1,9 @@
 **Quantum Minecraft Dynamics** (QMD) is a mod that brings some real (and some fictional) Particle Physics to minecraft. This mod is an addon to the fantastic mod Nuclearcraft by Tomdodd4598.
 
-This wiki is currently up to date for version 1.2!
-Other language Wikis:
+This wiki is currently up to date for version 1.5-beta2!
+Need a quick start guide? Go [here!](https://github.com/Lach01298/QMD/wiki/Getting-Started-&-General-Progression-%5BWIP%5D)
 
+Other language Wikis:
 [CHS Version丨简体中文翻译](https://github.com/WuzgXY-GitHub/QMD-CHS-Wiki/wiki/%E4%B8%BB%E9%A1%B5)
 
 ![2020-08-13_13 21 12](https://user-images.githubusercontent.com/8176057/90090643-e1ed0b80-dd67-11ea-96af-651b1e65f65b.png)
@@ -39,6 +40,8 @@ Other language Wikis:
 ## Machines and parts
 * [Ore Leacher](https://github.com/Lach01298/QMD/wiki/Ore-Leacher)
 * [Irradiator](https://github.com/Lach01298/QMD/wiki/Irradiator)
+* [Atmosphere Collector](https://github.com/Lach01298/QMD/wiki/Atmosphere-Collector)
+* [Liquid Collector](https://github.com/Lach01298/QMD/wiki/Liquid-Collector)
 * Tungsten Carbide Neutron Reflector
 * Hafnium Neutron Shield
 * Strontium 90 RTG
