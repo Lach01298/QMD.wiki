@@ -1,6 +1,6 @@
 # Atmosphere Collector
 The atmosphere collector is a machine that collects the atmosphere around it at the cost of power, depending on the amount of air spaces in a 5x5x5 cube centered on itself, as seen in the following image:
-<img width="1920" height="1080" alt="A collector's range." src="https://github.com/user-attachments/assets/1158fa16-aac2-43cc-ace9-40297305d93b" />
+![An Atmosphere collector's range](https://github.com/user-attachments/assets/1158fa16-aac2-43cc-ace9-40297305d93b)
 It is the intended way to obtain gases such as nitrogen, helium, argon and neon.
 
 # Operation
