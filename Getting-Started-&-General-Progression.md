@@ -1,10 +1,12 @@
 This page has been created as a guide to starting QMD as well as give a general progression "path".
 
-**It is currently WIP!**
+Each stage also has a few videos associated with it, if you prefer to watch rather than read!
 
-# Stage 0: Setting up
+# Stage 1: Setting up
 ## Stage Description
-In this stage, you are building up the infrastructure to support accelerator resource costs, and running costs.
+In this stage, you'll build the basic infrastructure required to craft and operate accelerators, as well as expand your power and material generation to accomodate their operating costs. By the end of this stage, you should be ready to craft your first accelerator!
+
+Video: [Lesson 1: Basic Setup](https://youtu.be/xzDuit_bDYw)
 
 ## Items, Machines, Multiblocks unlocked in this stage
 
@@ -30,9 +32,14 @@ Obtained by irradiating silicon wafers in a fission reactor.
 - Craft supercoolers and a stack of NC machine upgrades.
 - Get at least 1,000 mb of Liquid Helium (LHe)
 
-# Stage 1: Simple Accelerators and Particle Chamber multiblocks
+# Stage 2: Basic Multiblocks
 ## Stage Description
-In this stage, you will be building your first couple linear accelerators and particle chamber multiblocks (mostly target chambers).
+This stage includes the construction and operation of the Linear Accelerator, and the Target Chamber multiblocks. By the end of this stage, you'll produce p-type doped silicon, needed to craft more advanced multiblocks.
+
+Videos: 
+* [Lesson 2.1: How do particles work?](https://youtu.be/YQLsOt1Pyjc)
+* [Lesson 2.2: Linear Accelerator](https://youtu.be/sPv4WlzK7p0)
+* [Lesson 2.3: Basic Particle Chambers](https://youtu.be/mTVtK1xaZUY)
 
 ## Items, Machines, Multiblocks unlocked in this stage
 
@@ -64,9 +71,11 @@ Particle Chamber Detectors are blocks used in Particle Chambers, to increase the
 - Have an accelerator capable of accelerating particles to 5 MeV.
 - More stainless steel, steel, tough alloy and bronze.
 
-# Stage 2: Advanced Accelerators
+# Stage 3: Advanced Multiblocks
 ## Stage Description
-In this stage, you gain access to synchrotrons, more specialized accelerators, and prepare for the QMD endgame.
+In this stage, you get access to the advanced tier of multiblocks, which includes synchrotrons, beam diverters and beam splitters. By the end of this stage, you'll produce BSCCO dust, needed for the elite tier of multiblocks!
+
+Video: [Lesson 3: Advanced Accelerators](https://youtu.be/KIvly66vZjY)
 
 ## Items, Machines, Multiblocks unlocked in this stage
 
@@ -89,9 +98,13 @@ BSCCO (Bismuth Strontium Calcium Copper Oxide, pronounced "bisko") is a material
 - More LHe and Liquid Nitrogen (LN2)
 - Even more stainless steel, steel, tough alloy and bronze.
 
-# Stage 3: QMD Endgame
+# Stage 4: Elite Multiblocks/Endgame
 ## Stage Description
-The endgame of QMD. In this stage, you're finally able to make power from QMD, rather than throwing all your power at it, as well as make antimatter and awesome gear.
+This stage includes the elite tier of multiblocks and high-end gear of QMD. In this stage, you can manipulate particles to the fullest extent, by slowing them down, colliding them at high energies with each other, produce antimatter and even make energy! You'll also gain access to QMD's gear, such as the HEV suit and the antimatter weaponry, which lets you use antimatter to destroy the world and your friends!
+
+Videos:
+* [Lesson 4.1: Decelerators and Collision Chambers](https://youtu.be/3evuq3yTUSg)
+* [Lesson 4.2: Fusion and Antimatter](https://youtu.be/mh2JmudB61Q)
 
 ## Items, Machines and Multiblocks unlocked in this stage
 
@@ -105,19 +118,22 @@ Decelerators are an Accelerator-type multiblock, that decelerate particles. Usef
 Collision Chambers are a Particle Chamber-type multiblock. They allow for the creation of more exotic particles by smashing very focused (default recipes require focus >= 5) particles into each other, usually at very high energies.
 
 ### [Exotic Containment](https://github.com/Lach01298/QMD/wiki/Neutral-Exotic-Containment)
-Exotic Containments are a Vacuum Chamber-type multiblock. Exotic Containments are used to hold antimatter, and filling and emptying cells.
+Exotic Containments are a Vacuum Chamber-type multiblock. Exotic Containments are used to hold & produce antimatter.
 
 ### [Nucleosynthesis Chamber (NSC)](https://github.com/Lach01298/QMD/wiki/Nucleosynthesis-Chamber)
 Nucleosynthesis Chambers are a Vacuum Chamber-type multiblock. NSCs are used to perform two functions: muon-catalyzed fusion and the r-process.
 In muon-catalyzed fusion, two fluids (light elements) are fused with the help of muons, to produce one or two fluids and heat.
 In the r-process, a fluid (a molten element that is iron or heavier) is transmuted into a heavier element with the help of a neutron beam, producing heat in the process. 
-Heat can be absorbed by a mercury coolant, that can be used to spin a turbine for energy production. Muon-catalyzed fusion is able to produce energy, with the correct setup.
+The heat can be absorbed using a mercury coolant loop, which can then produce energy if used in a turbine. The muon-catalyzed fusion process is even able to produce enough heat to be power-positive!
 
 ### [Lepton Cannon](https://github.com/Lach01298/QMD/wiki/Lepton-Cannon)
 The Lepton Cannon is a ranged weapon that uses a lepton matter-antimatter pair (positronium, muonium and tauonium) as ammunition. Each type of ammunition deals a different amount of damage to entities, and has a different range. Beams shot from the weapon are able to pass through blocks.
 
 ### [Gluon Gun](https://github.com/Lach01298/QMD/wiki/Gluon-Gun)
-Gluon Gun is a ranged mining tool that is able to break through almost everything from a great distance. It operates on glueballs.
+The Gluon Gun is a ranged mining tool that is able to break through almost everything from a great distance. It operates on glueballs.
+
+### [Antimatter Launcher](https://github.com/Lach01298/QMD/wiki/Antimatter-Launcher)
+The Antimatter Launcher is a ranged weapon that uses antimatter (anti-H, anti-D, anti-T, anti-He-3 and anti-He) as ammunition. It launches a small quantity into the world, which explodes on contact with matter, creating gamma flashes and explosions whose strength depends on the type of antimatter used.
 
 ## Requirements to progress into the next stage
 - None, you have reached QMD's endgame! Congratulations on making it this far!
