@@ -57,7 +57,9 @@ The vacuum chamber heaters are required to cool the multiblock while recipes are
 Just like with NCO reactors, overcooling penalties can also apply here, so try to cool as close as you can to the produced heat! The overcooling penalty kicks in at 20 kH/t of overcooling.
 
 Heaters perform the following heating recipes:
+
 1 Mercury + 512 H = 2 High Pressure Mercury
+
 1 Hot Mercury + 256 H = 2 High Pressure Mercury
 
 # Standard Operation
