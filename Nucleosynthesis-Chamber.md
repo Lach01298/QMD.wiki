@@ -50,22 +50,24 @@ Every recipe produces a certain amount of heat (which must be cooled using the h
 To calculate the produced heat per tick, take the heat per recipe and divide it by the recipe time, which is just the pu needed divided by the pu/t of the input particle beam.
 
 For example:
-The Hydrogen/Deuterium recipe requires 817 pu of muons and produces 5493 H when complete. If the input beam is 100 pu/t of muons, then the produced heat per tick is 5493/(817/100) = 5493/8.17 = 672.34 H/t.
-
+The Hydrogen/Deuterium recipe requires 143.1 kpu of muons and produces 5.49 MH when complete. If the input beam is 10 kpu/t of muons, then the produced heat per tick is 5.49M/(143.1k/10) = 383.65 kH/t
 ## Heaters
 The vacuum chamber heaters are required to cool the multiblock while recipes are taking place in it. Vacuum chamber heaters are the equivalent of heatsinks (SFR) or coolant heaters (MSR) for the nucleosynthesis chamber, they have placement rules and provide cooling when these rules are satisfied.
 
-Just like with NCO reactors, overcooling penalties can also apply here, so try to cool as close as you can to the produced heat! There is a leniency of +- 20 H/t that gives no efficiency penalties. 
+Just like with NCO reactors, overcooling penalties can also apply here, so try to cool as close as you can to the produced heat! The overcooling penalty kicks in at 20 kH/t of overcooling.
 
-Heaters convert mercury to hot mercury at a ratio of 1 H/t = 1 mb/t of hot mercury.
+Heaters perform the following heating recipes:
+1 Mercury + 512 H = 2 High Pressure Mercury
+1 Hot Mercury + 256 H = 2 High Pressure Mercury
 
 # Standard Operation
-A multiblock that has enough energy, magnet coolant (liquid nitrogen is recommended), mercury, and the right fluids-particle combination, it performs fusion (or nucleosynthesis), while also heating up mercury!
-Hot mercury can be used in a turbine to generate power (temporary until heat exchangers are added), at a rate of 512 RF/mb and ideal expansion 400%.
-Once passed through a turbine, it cools down to regular mercury and can be input into the multiblock to complete a loop.
 ![fusion2](https://github.com/Lach01298/QMD/assets/63863162/12f5364c-443c-4ca2-8d3c-ee2ebc9ec8dd)
-
 *Working multiblock*
+
+A multiblock that has enough energy, magnet coolant (liquid nitrogen is recommended), mercury, and the right fluids-particle combination, it performs fusion (or nucleosynthesis), while also heating up mercury!
+The produced high-pressure mercury can be used in a turbine to produce energy, with a power density of 256 RF/mB HPM. The exhaust mercury then requires cooling into hot mercury, to complete the coolant loop. This cooling can be done in a heat exchanger with water, to produce HPS for additional energy, or in a condenser. In the following image, you can see a flowchart of example coolant loops!
+![coolant loops](https://github.com/user-attachments/assets/0cfce5fd-1aaf-4e94-87af-363f5e399bfb)
+
 
 # Precautions
 1) Keep LN2 and mercury coolants topped up at all times!
