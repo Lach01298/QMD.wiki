@@ -232,10 +232,10 @@ For adding a custom particle the addParticle method must be triggered in preinit
 
 * mods.qmd.particle.addParticle(String custom_name, String textureLocation, double mass, double charge, double spin, { boolean weakCharged, boolean coloured})
 
-The texture location is in \resources\contenttweaker\textures\particles\ plus the textureLocation e.g 'particle.png'
+The texture location is in \resources\qmd\textures\particles\ plus the textureLocation e.g 'particle.png'
 Once created your particle can be used in other scripts via <particle:custom_name>
 
-For setting the in game name and description it can be done by a .lang file in \resources\contenttweaker\lang\ with the variables : qmd.particle.custom_name.name and qmd.particle.custom_name.desc
+For setting the in game name and description it can be done by a .lang file in \resources\qmd\lang\ with the variables : qmd.particle.custom_name.name and qmd.particle.custom_name.desc
 
 Other information can be add to the particle after creation like what component particles it is made of:
 
