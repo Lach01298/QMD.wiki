@@ -6,13 +6,16 @@ Each stage also has a few videos associated with it, if you prefer to watch rath
 ## Stage Description
 In this stage, you'll build the basic infrastructure required to craft and operate accelerators, as well as expand your power and material generation to accomodate their operating costs. By the end of this stage, you should be ready to craft your first accelerator!
 
-Video: [Lesson 1: Basic Setup](https://youtu.be/xzDuit_bDYw)
+Video: [Lesson 1: Basic Setup](https://youtu.be/jMdmCB4uprQ)
 
 ## Items, Machines, Multiblocks unlocked in this stage
 
 ### Atmosphere Collector
-This is a machine that collects the atmosphere around it. It works like a radiation scrubber; for maximum efficiency (read: maximum collection rate), have as many air blocks around it, in a sphere of radius 4, as you can.
+This is a machine that collects the atmosphere around it. The more air blocks around it, the faster it collects "atmosphere".
 Produces up to 1,000 mb/t of compressed air at 100 RF/t cost. (default numbers)
+
+### Liquid Collector
+This is a machine that collects liquids around it. The more liquid blocks around it, the faster it collects liquid. 
 
 ### Ore Leacher
 This machine enables you to process ores more efficiently, at the cost of some energy, and sulfuric, hydrochloric and nitric acid (16 mb of each).
